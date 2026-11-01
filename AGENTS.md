@@ -113,6 +113,8 @@ relevant child AGENTS.md
 
 ## Child DOX Index
 
+- [i18n/AGENTS.md](i18n/AGENTS.md): English and Czech presentation catalogs.
+
 This root retains repository-wide contracts and files outside the child scopes
 below.
 
@@ -149,6 +151,11 @@ below.
   preparation.
 
 # Local Contracts
+
+- Shared field labels/descriptions and choice labels accept deferred `Text` from
+  `the8020/i18n/messages.ts`. Definitions remain ordinary language-neutral Zod
+  schemas; consumers prepare and resolve presentation text in their own scope.
+  Choice help resolves labels before ordinary list filtering.
 
 - This package owns the Kysely/Zod pins and committed bundles in `vendor/`.
   Consumers retain `kysely.ts` and `fields.ts`; their `@deno-types` bindings use
@@ -300,3 +307,9 @@ below.
   and schema validation. Native database tests run this package against both the
   SQL and transaction bridge; live PostgreSQL coverage requires the configured
   disposable test database.
+
+## Localized choices
+
+- `choiceHelp` accepts deferred Message values for display-only string statuses;
+  these resolve when help is requested. Stored identifiers use
+  `{ value, label }` with a translated label and a stable value.

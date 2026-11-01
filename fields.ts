@@ -1,3 +1,9 @@
+import { msg } from "/p/the8020/db/i18n/messages.ts";
+import {
+  isMessage,
+  type Message,
+  type Text,
+} from "/p/the8020/i18n/messages.ts";
 // @deno-types="./vendor/zod.ts"
 import { z } from "./vendor/zod.js";
 import type { JSONValue, LogicalType } from "./src/schema.ts";
@@ -61,8 +67,8 @@ export interface ValueHelpRequest {
 
 export interface ValueHelpItem<Value> {
   value: Value;
-  label: string;
-  description?: string;
+  label: Text;
+  description?: Text;
 }
 
 export interface ValueHelpPage {
@@ -82,8 +88,8 @@ export type MultipleValues =
 /** Meaning shared by forms, lists, and other consumers of a Zod field. */
 export interface FieldMetadata<Value = unknown> {
   storage?: FieldStorage<Value>;
-  label?: string;
-  description?: string;
+  label?: Text;
+  description?: Text;
   multiple?: FieldMultiple;
   valueHelp?(
     request: ValueHelpRequest,
@@ -181,23 +187,31 @@ export function multipleValues(schema: z.ZodType): MultipleValues | undefined {
 /** Search and page known choices without restricting the field's valid values. */
 export function choiceHelp<Value extends string | number | boolean>(
   schema: z.ZodType<Value>,
-  items: readonly (Value | ValueHelpItem<Value>)[],
+  items: readonly (
+    | Value
+    | ValueHelpItem<Value>
+    | (Value extends string ? Message : never)
+  )[],
 ): NonNullable<FieldMetadata<Value>["valueHelp"]> {
-  const rows = items.map((item) =>
-    typeof item === "object"
-      ? { value: item.value, label: item.label }
-      : { value: item, label: String(item) }
-  );
   return async (request) => {
+    const { prepareTexts, text } = await import("/p/the8020/i18n/mod.ts");
+    await prepareTexts(items);
+    const rows = items.map((item) =>
+      isMessage(item)
+        ? { value: text(item), label: text(item) }
+        : typeof item === "object"
+        ? { value: item.value, label: text(item.label) }
+        : { value: item, label: String(item) }
+    );
     const { queryValueHelp } = await import("/p/the8020/uui/lists.ts");
     return queryValueHelp(
       z.object({
         value: field(schema, {
-          label: fieldMetadata(schema)?.label ?? "Value",
+          label: fieldMetadata(schema)?.label ?? msg("fields.value"),
         }),
         label: field(z.string(), {
-          label: "Name",
-          description: "The name or meaning of this choice.",
+          label: msg("fields.name"),
+          description: msg("fields.the_name_or_meaning_of_this_choice"),
         }),
       }),
       rows,
@@ -218,8 +232,7 @@ export function decimal(precision: number, scale: number): z.ZodString {
         return false;
       }
     }, {
-      error:
-        `Enter a decimal with exactly ${scale} decimal places and at most ${precision} total digits.`,
+      params: { text: msg("validation.decimal", { scale, precision }) },
     }),
     { storage: { type: "decimal", precision, scale } },
   );
@@ -227,7 +240,7 @@ export function decimal(precision: number, scale: number): z.ZodString {
 
 /** A monetary amount; currency is a separate field when the application needs it. */
 export function money(precision = 18, scale = 2): z.ZodString {
-  return field(decimal(precision, scale), { label: "Amount" });
+  return field(decimal(precision, scale), { label: msg("fields.amount") });
 }
 
 function normalizeStorage(storage: Storage): Readonly<Storage> {

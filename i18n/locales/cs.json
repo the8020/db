@@ -1,0 +1,24 @@
+{
+  "name": "Čeština",
+  "texts": {
+    "fields.name": "Název",
+    "fields.the_name_or_meaning_of_this_choice": "Název nebo význam této volby.",
+    "fields.amount": "Částka",
+    "table.database_table": "Databázová tabulka",
+    "table.choose_a_table_by_its_name_or": "Vyberte tabulku podle názvu nebo balíčku. Otevřete ji pro procházení řádků a prohlížení polí.",
+    "table.status": "Stav",
+    "table.the_table_s_current_catalog_state": "Aktuální stav tabulky v katalogu.",
+    "package.description": "DSL databázových tabulek, běhová vrstva Kysely a vyhodnocovač 80|20",
+    "programs.sql.description": "Spouštění SQL nad systémovou databází",
+    "programs.tables-list.description": "Seznam databázových tabulek",
+    "programs.tables-sync.description": "Synchronizace databázové tabulky",
+    "programs.tables-sync-all.description": "Synchronizace všech aktivovaných databázových tabulek",
+    "programs.tables-trim.description": "Trvalé odstranění vyřazených databázových objektů",
+    "programs.tables-compare.description": "Porovnání tabulky s aktivovanou definicí",
+    "programs.tables-definitions.description": "Seznam aktivovaných definic tabulek",
+    "programs.check.description": "Kontrola systémové databáze",
+    "programs.tables-inspect.description": "Prohlížení databázové tabulky",
+    "validation.decimal": "Zadejte číslo s přesně {scale} desetinnými místy a nejvýše {precision} číslicemi celkem.",
+    "fields.value": "Hodnota"
+  }
+}

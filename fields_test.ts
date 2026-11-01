@@ -12,6 +12,46 @@ import {
   money,
   z,
 } from "./fields.ts";
+import {
+  defaultConfiguration,
+  Localization,
+  messages,
+  withLocalization,
+} from "/p/the8020/i18n/mod.ts";
+
+Deno.test("display choices localize per request while stored values stay unchanged", async () => {
+  const msg = messages("example/status", { ready: "Ready" });
+  const help = choiceHelp(z.string(), [msg("ready"), {
+    value: "READY",
+    label: msg("ready"),
+  }]);
+  const page = () =>
+    help({
+      query: { search: "", filters: {}, sort: null },
+      offset: 0,
+      limit: 10,
+    });
+  const results = await Promise.all(["en", "cs"].map(async (language) => {
+    const localization = new Localization(
+      language,
+      defaultConfiguration,
+      (packageId) =>
+        Promise.resolve({
+          package: packageId,
+          language,
+          texts: { ready: language === "cs" ? "Připraveno" : "Ready" },
+        }),
+    );
+    return await withLocalization(localization, page);
+  }));
+  assertEquals(results.map((page) => page.rows), [
+    [{ value: "Ready", label: "Ready" }, { value: "READY", label: "Ready" }],
+    [{ value: "Připraveno", label: "Připraveno" }, {
+      value: "READY",
+      label: "Připraveno",
+    }],
+  ]);
+});
 
 Deno.test("known choices retain open fields and use typed queries before paging", async () => {
   const source = field(z.string(), { label: "Status" });

@@ -1,0 +1,24 @@
+{
+  "name": "English",
+  "texts": {
+    "fields.name": "Name",
+    "fields.the_name_or_meaning_of_this_choice": "The name or meaning of this choice.",
+    "fields.amount": "Amount",
+    "table.database_table": "Database table",
+    "table.choose_a_table_by_its_name_or": "Choose a table by its name or owning package. Open it to browse rows and inspect its fields.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "The table's current catalog state.",
+    "package.description": "80|20 database table DSL, Kysely runtime, and evaluator",
+    "programs.sql.description": "Run SQL against the system database",
+    "programs.tables-list.description": "List database tables",
+    "programs.tables-sync.description": "Synchronize a database table",
+    "programs.tables-sync-all.description": "Synchronize all activated database tables",
+    "programs.tables-trim.description": "Permanently trim retired database objects",
+    "programs.tables-compare.description": "Compare a table to its activated definition",
+    "programs.tables-definitions.description": "List activated table definitions",
+    "programs.check.description": "Check the system database",
+    "programs.tables-inspect.description": "Inspect a database table",
+    "validation.decimal": "Enter a decimal with exactly {scale} decimal places and at most {precision} total digits.",
+    "fields.value": "Value"
+  }
+}

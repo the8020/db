@@ -1,9 +1,9 @@
+import { msg } from "/p/the8020/db/i18n/messages.ts";
 import { choiceHelp, field, z } from "../fields.ts";
 
 export const tableId: z.ZodString = field(z.string(), {
-  label: "Database table",
-  description:
-    "Choose a table by its name or owning package. Open it to browse rows and inspect its fields.",
+  label: msg("table.database_table"),
+  description: msg("table.choose_a_table_by_its_name_or"),
   valueHelp: async (request) => {
     const { kernel } = await import("@the8020/kernel");
     const { queryValueHelp } = await import("/p/the8020/uui/lists.ts");
@@ -23,8 +23,8 @@ export const tableId: z.ZodString = field(z.string(), {
         package: packageId,
         module: sourceInfo.shape.path,
         state: field(z.string(), {
-          label: "Status",
-          description: "The table's current catalog state.",
+          label: msg("table.status"),
+          description: msg("table.the_table_s_current_catalog_state"),
           valueHelp: choiceHelp(z.string(), ["active", "retired"]),
         }),
       }),
