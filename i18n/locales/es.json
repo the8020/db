@@ -1,0 +1,24 @@
+{
+  "name": "Español",
+  "texts": {
+    "fields.name": "Nombre",
+    "fields.the_name_or_meaning_of_this_choice": "Nombre o significado de esta opción.",
+    "fields.amount": "Importe",
+    "table.database_table": "Tabla de base de datos",
+    "table.choose_a_table_by_its_name_or": "Elija una tabla por su nombre o por el paquete al que pertenece. Ábrala para explorar filas e inspeccionar sus campos.",
+    "table.status": "Estado",
+    "table.the_table_s_current_catalog_state": "Estado actual de la tabla en el catálogo.",
+    "package.description": "DSL de tablas de base de datos, entorno Kysely y evaluador de 80|20",
+    "programs.sql.description": "Ejecutar SQL en la base de datos del sistema",
+    "programs.tables-list.description": "Listar tablas de la base de datos",
+    "programs.tables-sync.description": "Sincronizar una tabla de la base de datos",
+    "programs.tables-sync-all.description": "Sincronizar todas las tablas activadas de la base de datos",
+    "programs.tables-trim.description": "Eliminar permanentemente objetos retirados de la base de datos",
+    "programs.tables-compare.description": "Comparar una tabla con su definición activada",
+    "programs.tables-definitions.description": "Listar definiciones de tablas activadas",
+    "programs.check.description": "Comprobar la base de datos del sistema",
+    "programs.tables-inspect.description": "Inspeccionar una tabla de la base de datos",
+    "validation.decimal": "Introduzca un decimal con exactamente {scale} decimales y un máximo de {precision} dígitos en total.",
+    "fields.value": "Valor"
+  }
+}

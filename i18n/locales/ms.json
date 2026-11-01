@@ -1,0 +1,24 @@
+{
+  "name": "Bahasa Melayu",
+  "texts": {
+    "fields.name": "Nama",
+    "fields.the_name_or_meaning_of_this_choice": "Nama atau maksud pilihan ini.",
+    "fields.amount": "Amaun",
+    "table.database_table": "Jadual pangkalan data",
+    "table.choose_a_table_by_its_name_or": "Pilih jadual mengikut nama atau pakej pemiliknya. Buka untuk melayari baris dan memeriksa medannya.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Keadaan katalog semasa jadual.",
+    "package.description": "DSL jadual pangkalan data, masa jalan Kysely dan penilai 80|20",
+    "programs.sql.description": "Jalankan SQL pada pangkalan data sistem",
+    "programs.tables-list.description": "Senaraikan jadual pangkalan data",
+    "programs.tables-sync.description": "Segerakkan jadual pangkalan data",
+    "programs.tables-sync-all.description": "Segerakkan semua jadual pangkalan data yang diaktifkan",
+    "programs.tables-trim.description": "Pangkas objek pangkalan data yang dihentikan secara kekal",
+    "programs.tables-compare.description": "Bandingkan jadual dengan takrif diaktifkannya",
+    "programs.tables-definitions.description": "Senaraikan takrif jadual yang diaktifkan",
+    "programs.check.description": "Semak pangkalan data sistem",
+    "programs.tables-inspect.description": "Periksa jadual pangkalan data",
+    "validation.decimal": "Masukkan perpuluhan dengan tepat {scale} tempat perpuluhan dan jumlah maksimum {precision} digit.",
+    "fields.value": "Nilai"
+  }
+}

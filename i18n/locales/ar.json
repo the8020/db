@@ -1,0 +1,24 @@
+{
+  "name": "العربية",
+  "texts": {
+    "fields.name": "الاسم",
+    "fields.the_name_or_meaning_of_this_choice": "اسم هذا الخيار أو معناه.",
+    "fields.amount": "المبلغ",
+    "table.database_table": "جدول قاعدة البيانات",
+    "table.choose_a_table_by_its_name_or": "اختر جدولاً باسمه أو بالحزمة المالكة له. افتحه لاستعراض الصفوف وفحص الحقول.",
+    "table.status": "الحالة",
+    "table.the_table_s_current_catalog_state": "حالة الجدول الحالية في الفهرس.",
+    "package.description": "لغة تعريف جداول قاعدة بيانات \u206680|20\u2069 وبيئة تشغيل Kysely والمقيّم",
+    "programs.sql.description": "تنفيذ SQL على قاعدة بيانات النظام",
+    "programs.tables-list.description": "عرض جداول قاعدة البيانات",
+    "programs.tables-sync.description": "مزامنة جدول قاعدة بيانات",
+    "programs.tables-sync-all.description": "مزامنة جميع جداول قاعدة البيانات المفعّلة",
+    "programs.tables-trim.description": "إزالة عناصر قاعدة البيانات المستبعدة نهائياً",
+    "programs.tables-compare.description": "مقارنة جدول بتعريفه المفعّل",
+    "programs.tables-definitions.description": "عرض تعريفات الجداول المفعّلة",
+    "programs.check.description": "فحص قاعدة بيانات النظام",
+    "programs.tables-inspect.description": "فحص جدول قاعدة بيانات",
+    "validation.decimal": "أدخل عدداً عشرياً يحتوي على {scale} منازل عشرية بالضبط وبحد أقصى {precision} أرقام إجمالاً.",
+    "fields.value": "القيمة"
+  }
+}

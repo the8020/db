@@ -1,0 +1,24 @@
+{
+  "name": "Slovenščina",
+  "texts": {
+    "fields.name": "Ime",
+    "fields.the_name_or_meaning_of_this_choice": "Ime ali pomen te izbire.",
+    "fields.amount": "Znesek",
+    "table.database_table": "Tabela zbirke podatkov",
+    "table.choose_a_table_by_its_name_or": "Izberite tabelo po imenu ali lastniškem paketu. Odprite jo za pregled vrstic in polj.",
+    "table.status": "Stanje",
+    "table.the_table_s_current_catalog_state": "Trenutno stanje tabele v katalogu.",
+    "package.description": "80|20 DSL za tabele zbirke podatkov, izvajalno okolje Kysely in vrednotenje",
+    "programs.sql.description": "Izvede SQL v sistemski zbirki podatkov",
+    "programs.tables-list.description": "Prikaže tabele zbirke podatkov",
+    "programs.tables-sync.description": "Sinhronizira tabelo zbirke podatkov",
+    "programs.tables-sync-all.description": "Sinhronizira vse aktivirane tabele zbirke podatkov",
+    "programs.tables-trim.description": "Trajno odstrani opuščene objekte zbirke podatkov",
+    "programs.tables-compare.description": "Primerja tabelo z njeno aktivirano definicijo",
+    "programs.tables-definitions.description": "Prikaže aktivirane definicije tabel",
+    "programs.check.description": "Preveri sistemsko zbirko podatkov",
+    "programs.tables-inspect.description": "Pregleda tabelo zbirke podatkov",
+    "validation.decimal": "Vnesite decimalno število z natanko {scale} decimalnimi mesti in največ {precision} števkami skupaj.",
+    "fields.value": "Vrednost"
+  }
+}

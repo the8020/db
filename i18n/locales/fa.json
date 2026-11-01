@@ -1,0 +1,24 @@
+{
+  "name": "فارسی",
+  "texts": {
+    "fields.name": "نام",
+    "fields.the_name_or_meaning_of_this_choice": "نام یا معنای این گزینه.",
+    "fields.amount": "مبلغ",
+    "table.database_table": "جدول پایگاه داده",
+    "table.choose_a_table_by_its_name_or": "جدول را با نام یا بستهٔ مالک آن انتخاب کنید. برای مرور سطرها و بررسی فیلدها آن را باز کنید.",
+    "table.status": "وضعیت",
+    "table.the_table_s_current_catalog_state": "وضعیت فعلی جدول در فهرست.",
+    "package.description": "زبان تعریف جدول، محیط اجرای Kysely و ارزیاب پایگاه دادهٔ \u206680|20\u2069",
+    "programs.sql.description": "اجرای SQL روی پایگاه دادهٔ سیستم",
+    "programs.tables-list.description": "فهرست جدول‌های پایگاه داده",
+    "programs.tables-sync.description": "همگام‌سازی یک جدول پایگاه داده",
+    "programs.tables-sync-all.description": "همگام‌سازی همهٔ جدول‌های فعال‌شدهٔ پایگاه داده",
+    "programs.tables-trim.description": "حذف دائمی ساختارهای بازنشستهٔ پایگاه داده",
+    "programs.tables-compare.description": "مقایسهٔ جدول با تعریف فعال‌شدهٔ آن",
+    "programs.tables-definitions.description": "فهرست تعریف‌های فعال‌شدهٔ جدول‌ها",
+    "programs.check.description": "بررسی پایگاه دادهٔ سیستم",
+    "programs.tables-inspect.description": "بررسی یک جدول پایگاه داده",
+    "validation.decimal": "عددی اعشاری با دقیقاً {scale} رقم اعشار و حداکثر {precision} رقم در مجموع وارد کنید.",
+    "fields.value": "مقدار"
+  }
+}

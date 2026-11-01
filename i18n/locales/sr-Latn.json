@@ -1,0 +1,24 @@
+{
+  "name": "Srpski (latinica)",
+  "texts": {
+    "fields.name": "Naziv",
+    "fields.the_name_or_meaning_of_this_choice": "Naziv ili značenje ovog izbora.",
+    "fields.amount": "Iznos",
+    "table.database_table": "Tabela baze podataka",
+    "table.choose_a_table_by_its_name_or": "Izaberi tabelu po nazivu ili paketu kojem pripada. Otvori je za pregled redova i polja.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Trenutno stanje tabele u katalogu.",
+    "package.description": "DSL tabela baze podataka, izvršno okruženje Kysely i evaluator za 80|20",
+    "programs.sql.description": "Izvršava SQL nad sistemskom bazom podataka",
+    "programs.tables-list.description": "Prikazuje tabele baze podataka",
+    "programs.tables-sync.description": "Sinhronizuje tabelu baze podataka",
+    "programs.tables-sync-all.description": "Sinhronizuje sve aktivirane tabele baze podataka",
+    "programs.tables-trim.description": "Trajno uklanja povučene objekte baze podataka",
+    "programs.tables-compare.description": "Poredi tabelu sa njenom aktiviranom definicijom",
+    "programs.tables-definitions.description": "Prikazuje aktivirane definicije tabela",
+    "programs.check.description": "Proverava sistemsku bazu podataka",
+    "programs.tables-inspect.description": "Pregleda tabelu baze podataka",
+    "validation.decimal": "Unesi decimalni broj sa tačno {scale} decimalnih mesta i najviše {precision} cifara ukupno.",
+    "fields.value": "Vrednost"
+  }
+}

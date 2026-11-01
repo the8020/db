@@ -1,0 +1,24 @@
+{
+  "name": "Norsk bokmål",
+  "texts": {
+    "fields.name": "Navn",
+    "fields.the_name_or_meaning_of_this_choice": "Navnet på eller betydningen av dette valget.",
+    "fields.amount": "Beløp",
+    "table.database_table": "Databasetabell",
+    "table.choose_a_table_by_its_name_or": "Velg en tabell etter navn eller eierpakke. Åpne den for å bla gjennom rader og undersøke feltene.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Tabellens gjeldende katalogtilstand.",
+    "package.description": "80|20-DSL for databasetabeller, Kysely-kjøretid og evaluator",
+    "programs.sql.description": "Kjør SQL mot systemdatabasen",
+    "programs.tables-list.description": "Vis databasetabeller",
+    "programs.tables-sync.description": "Synkroniser en databasetabell",
+    "programs.tables-sync-all.description": "Synkroniser alle aktiverte databasetabeller",
+    "programs.tables-trim.description": "Fjern utgåtte databaseobjekter permanent",
+    "programs.tables-compare.description": "Sammenlign en tabell med den aktiverte definisjonen",
+    "programs.tables-definitions.description": "Vis aktiverte tabelldefinisjoner",
+    "programs.check.description": "Kontroller systemdatabasen",
+    "programs.tables-inspect.description": "Undersøk en databasetabell",
+    "validation.decimal": "Angi et desimaltall med nøyaktig {scale} desimaler og høyst {precision} sifre totalt.",
+    "fields.value": "Verdi"
+  }
+}

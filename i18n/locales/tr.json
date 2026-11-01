@@ -1,0 +1,24 @@
+{
+  "name": "Türkçe",
+  "texts": {
+    "fields.name": "Ad",
+    "fields.the_name_or_meaning_of_this_choice": "Bu seçeneğin adı veya anlamı.",
+    "fields.amount": "Tutar",
+    "table.database_table": "Veritabanı tablosu",
+    "table.choose_a_table_by_its_name_or": "Ada veya sahibi olan pakete göre bir tablo seçin. Satırları ve alanları incelemek için tabloyu açın.",
+    "table.status": "Durum",
+    "table.the_table_s_current_catalog_state": "Tablonun katalogdaki güncel durumu.",
+    "package.description": "80|20 veritabanı tablosu DSL'i, Kysely çalışma zamanı ve değerlendirici",
+    "programs.sql.description": "Sistem veritabanında SQL çalıştır",
+    "programs.tables-list.description": "Veritabanı tablolarını listele",
+    "programs.tables-sync.description": "Veritabanı tablosunu eşitle",
+    "programs.tables-sync-all.description": "Etkinleştirilmiş tüm veritabanı tablolarını eşitle",
+    "programs.tables-trim.description": "Kullanımdan kaldırılan veritabanı nesnelerini kalıcı olarak temizle",
+    "programs.tables-compare.description": "Tabloyu etkinleştirilmiş tanımıyla karşılaştır",
+    "programs.tables-definitions.description": "Etkinleştirilmiş tablo tanımlarını listele",
+    "programs.check.description": "Sistem veritabanını denetle",
+    "programs.tables-inspect.description": "Veritabanı tablosunu incele",
+    "validation.decimal": "Tam olarak {scale} ondalık basamak ve en fazla {precision} toplam rakam içeren bir sayı girin.",
+    "fields.value": "Değer"
+  }
+}

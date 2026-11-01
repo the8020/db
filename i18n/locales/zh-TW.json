@@ -1,0 +1,24 @@
+{
+  "name": "繁體中文（台灣）",
+  "texts": {
+    "fields.name": "名稱",
+    "fields.the_name_or_meaning_of_this_choice": "此選項的名稱或含義。",
+    "fields.amount": "金額",
+    "table.database_table": "資料庫表",
+    "table.choose_a_table_by_its_name_or": "按名稱或所屬套件選擇表。開啟可瀏覽資料列並檢查欄位。",
+    "table.status": "狀態",
+    "table.the_table_s_current_catalog_state": "此表在目錄中的目前狀態。",
+    "package.description": "80|20 資料庫表 DSL、Kysely 執行階段及求值器",
+    "programs.sql.description": "在系統資料庫上執行 SQL",
+    "programs.tables-list.description": "列出資料庫表",
+    "programs.tables-sync.description": "同步資料庫表",
+    "programs.tables-sync-all.description": "同步所有已啟用的資料庫表",
+    "programs.tables-trim.description": "永久清除停用的資料庫物件",
+    "programs.tables-compare.description": "將表與其已啟用的定義比較",
+    "programs.tables-definitions.description": "列出已啟用的表定義",
+    "programs.check.description": "檢查系統資料庫",
+    "programs.tables-inspect.description": "檢查資料庫表",
+    "validation.decimal": "輸入小數，必須恰有 {scale} 位小數，總位數最多為 {precision} 位。",
+    "fields.value": "值"
+  }
+}

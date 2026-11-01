@@ -1,0 +1,24 @@
+{
+  "name": "ไทย",
+  "texts": {
+    "fields.name": "ชื่อ",
+    "fields.the_name_or_meaning_of_this_choice": "ชื่อหรือความหมายของตัวเลือกนี้",
+    "fields.amount": "จำนวนเงิน",
+    "table.database_table": "ตารางฐานข้อมูล",
+    "table.choose_a_table_by_its_name_or": "เลือกตารางจากชื่อหรือแพ็กเกจเจ้าของ เปิดเพื่อเรียกดูแถวและตรวจสอบฟิลด์",
+    "table.status": "สถานะ",
+    "table.the_table_s_current_catalog_state": "สถานะแค็ตตาล็อกปัจจุบันของตาราง",
+    "package.description": "DSL ตารางฐานข้อมูล รันไทม์ Kysely และตัวประเมิน 80|20",
+    "programs.sql.description": "เรียกใช้ SQL กับฐานข้อมูลระบบ",
+    "programs.tables-list.description": "แสดงตารางฐานข้อมูล",
+    "programs.tables-sync.description": "ซิงโครไนซ์ตารางฐานข้อมูล",
+    "programs.tables-sync-all.description": "ซิงโครไนซ์ตารางฐานข้อมูลที่เปิดใช้ทั้งหมด",
+    "programs.tables-trim.description": "ตัดออบเจ็กต์ฐานข้อมูลที่เลิกใช้ถาวร",
+    "programs.tables-compare.description": "เปรียบเทียบตารางกับนิยามที่เปิดใช้",
+    "programs.tables-definitions.description": "แสดงนิยามตารางที่เปิดใช้",
+    "programs.check.description": "ตรวจสอบฐานข้อมูลระบบ",
+    "programs.tables-inspect.description": "ตรวจสอบตารางฐานข้อมูล",
+    "validation.decimal": "ป้อนทศนิยม {scale} ตำแหน่งพอดี และรวมไม่เกิน {precision} หลัก",
+    "fields.value": "ค่า"
+  }
+}

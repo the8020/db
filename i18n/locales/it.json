@@ -1,0 +1,24 @@
+{
+  "name": "Italiano",
+  "texts": {
+    "fields.name": "Nome",
+    "fields.the_name_or_meaning_of_this_choice": "Nome o significato di questa scelta.",
+    "fields.amount": "Importo",
+    "table.database_table": "Tabella del database",
+    "table.choose_a_table_by_its_name_or": "Scegli una tabella per nome o pacchetto di appartenenza. Aprila per esplorare le righe ed esaminare i campi.",
+    "table.status": "Stato",
+    "table.the_table_s_current_catalog_state": "Stato corrente della tabella nel catalogo.",
+    "package.description": "DSL per tabelle del database, runtime Kysely e valutatore di 80|20",
+    "programs.sql.description": "Esegui SQL sul database di sistema",
+    "programs.tables-list.description": "Elenca le tabelle del database",
+    "programs.tables-sync.description": "Sincronizza una tabella del database",
+    "programs.tables-sync-all.description": "Sincronizza tutte le tabelle attivate del database",
+    "programs.tables-trim.description": "Rimuovi definitivamente gli oggetti ritirati del database",
+    "programs.tables-compare.description": "Confronta una tabella con la sua definizione attivata",
+    "programs.tables-definitions.description": "Elenca le definizioni di tabella attivate",
+    "programs.check.description": "Verifica il database di sistema",
+    "programs.tables-inspect.description": "Esamina una tabella del database",
+    "validation.decimal": "Inserisci un decimale con esattamente {scale} cifre decimali e al massimo {precision} cifre totali.",
+    "fields.value": "Valore"
+  }
+}

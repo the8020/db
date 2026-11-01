@@ -1,0 +1,24 @@
+{
+  "name": "Latviešu",
+  "texts": {
+    "fields.name": "Nosaukums",
+    "fields.the_name_or_meaning_of_this_choice": "Šīs izvēles nosaukums vai nozīme.",
+    "fields.amount": "Summa",
+    "table.database_table": "Datubāzes tabula",
+    "table.choose_a_table_by_its_name_or": "Izvēlieties tabulu pēc nosaukuma vai īpašnieka pakotnes. Atveriet to, lai pārlūkotu rindas un pārskatītu laukus.",
+    "table.status": "Statuss",
+    "table.the_table_s_current_catalog_state": "Tabulas pašreizējais kataloga stāvoklis.",
+    "package.description": "80|20 datubāzes tabulu DSL, Kysely izpildvide un izvērtētājs",
+    "programs.sql.description": "Izpildīt SQL sistēmas datubāzē",
+    "programs.tables-list.description": "Uzskaitīt datubāzes tabulas",
+    "programs.tables-sync.description": "Sinhronizēt datubāzes tabulu",
+    "programs.tables-sync-all.description": "Sinhronizēt visas aktivizētās datubāzes tabulas",
+    "programs.tables-trim.description": "Neatgriezeniski noņemt vairs neizmantotos datubāzes objektus",
+    "programs.tables-compare.description": "Salīdzināt tabulu ar tās aktivizēto definīciju",
+    "programs.tables-definitions.description": "Uzskaitīt aktivizētās tabulu definīcijas",
+    "programs.check.description": "Pārbaudīt sistēmas datubāzi",
+    "programs.tables-inspect.description": "Pārskatīt datubāzes tabulu",
+    "validation.decimal": "Ievadiet decimālskaitli ar precīzi {scale} zīmēm aiz komata un ne vairāk kā {precision} cipariem kopā.",
+    "fields.value": "Vērtība"
+  }
+}

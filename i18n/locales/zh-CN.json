@@ -1,0 +1,24 @@
+{
+  "name": "简体中文",
+  "texts": {
+    "fields.name": "名称",
+    "fields.the_name_or_meaning_of_this_choice": "此选项的名称或含义。",
+    "fields.amount": "金额",
+    "table.database_table": "数据库表",
+    "table.choose_a_table_by_its_name_or": "按名称或所属软件包选择表。打开可浏览数据行并检查字段。",
+    "table.status": "状态",
+    "table.the_table_s_current_catalog_state": "此表在目录中的当前状态。",
+    "package.description": "80|20 数据库表 DSL、Kysely 运行时及求值器",
+    "programs.sql.description": "在系统数据库上运行 SQL",
+    "programs.tables-list.description": "列出数据库表",
+    "programs.tables-sync.description": "同步数据库表",
+    "programs.tables-sync-all.description": "同步所有已激活的数据库表",
+    "programs.tables-trim.description": "永久清除停用的数据库对象",
+    "programs.tables-compare.description": "将表与其已激活的定义比较",
+    "programs.tables-definitions.description": "列出已激活的表定义",
+    "programs.check.description": "检查系统数据库",
+    "programs.tables-inspect.description": "检查数据库表",
+    "validation.decimal": "输入小数，必须恰有 {scale} 位小数，总位数最多为 {precision} 位。",
+    "fields.value": "值"
+  }
+}

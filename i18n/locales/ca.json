@@ -1,0 +1,24 @@
+{
+  "name": "Català",
+  "texts": {
+    "fields.name": "Nom",
+    "fields.the_name_or_meaning_of_this_choice": "Nom o significat d'aquesta opció.",
+    "fields.amount": "Import",
+    "table.database_table": "Taula de base de dades",
+    "table.choose_a_table_by_its_name_or": "Tria una taula pel nom o pel paquet al qual pertany. Obre-la per explorar files i inspeccionar-ne els camps.",
+    "table.status": "Estat",
+    "table.the_table_s_current_catalog_state": "Estat actual de la taula al catàleg.",
+    "package.description": "DSL de taules de base de dades, entorn Kysely i avaluador de 80|20",
+    "programs.sql.description": "Executa SQL a la base de dades del sistema",
+    "programs.tables-list.description": "Llista taules de la base de dades",
+    "programs.tables-sync.description": "Sincronitza una taula de la base de dades",
+    "programs.tables-sync-all.description": "Sincronitza totes les taules activades de la base de dades",
+    "programs.tables-trim.description": "Elimina permanentment objectes retirats de la base de dades",
+    "programs.tables-compare.description": "Compara una taula amb la definició activada",
+    "programs.tables-definitions.description": "Llista les definicions de taules activades",
+    "programs.check.description": "Comprova la base de dades del sistema",
+    "programs.tables-inspect.description": "Inspecciona una taula de la base de dades",
+    "validation.decimal": "Introdueix un decimal amb exactament {scale} decimals i com a màxim {precision} dígits en total.",
+    "fields.value": "Valor"
+  }
+}

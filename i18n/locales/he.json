@@ -1,0 +1,24 @@
+{
+  "name": "עברית",
+  "texts": {
+    "fields.name": "שם",
+    "fields.the_name_or_meaning_of_this_choice": "השם או המשמעות של אפשרות זו.",
+    "fields.amount": "סכום",
+    "table.database_table": "טבלת מסד נתונים",
+    "table.choose_a_table_by_its_name_or": "בחרו טבלה לפי שמה או החבילה שבבעלותה. פתחו אותה כדי לעיין בשורות ולבדוק את השדות.",
+    "table.status": "מצב",
+    "table.the_table_s_current_catalog_state": "המצב הנוכחי של הטבלה בקטלוג.",
+    "package.description": "שפת הגדרת טבלאות, סביבת הריצה של Kysely ומעריך מסד הנתונים של \u206680|20\u2069",
+    "programs.sql.description": "הרצת SQL על מסד הנתונים של המערכת",
+    "programs.tables-list.description": "רשימת טבלאות מסד הנתונים",
+    "programs.tables-sync.description": "סנכרון טבלת מסד נתונים",
+    "programs.tables-sync-all.description": "סנכרון כל טבלאות מסד הנתונים שהופעלו",
+    "programs.tables-trim.description": "הסרה לצמיתות של אובייקטי מסד נתונים שיצאו משימוש",
+    "programs.tables-compare.description": "השוואת טבלה להגדרה שהופעלה",
+    "programs.tables-definitions.description": "רשימת הגדרות הטבלאות שהופעלו",
+    "programs.check.description": "בדיקת מסד הנתונים של המערכת",
+    "programs.tables-inspect.description": "בדיקת טבלת מסד נתונים",
+    "validation.decimal": "יש להזין מספר עשרוני עם בדיוק {scale} ספרות אחרי הנקודה ולכל היותר {precision} ספרות בסך הכול.",
+    "fields.value": "ערך"
+  }
+}

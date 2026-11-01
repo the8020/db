@@ -1,0 +1,24 @@
+{
+  "name": "Tiếng Việt",
+  "texts": {
+    "fields.name": "Tên",
+    "fields.the_name_or_meaning_of_this_choice": "Tên hoặc ý nghĩa của lựa chọn này.",
+    "fields.amount": "Số tiền",
+    "table.database_table": "Bảng cơ sở dữ liệu",
+    "table.choose_a_table_by_its_name_or": "Chọn bảng theo tên hoặc gói sở hữu. Mở để duyệt hàng và xem các trường.",
+    "table.status": "Trạng thái",
+    "table.the_table_s_current_catalog_state": "Trạng thái hiện tại của bảng trong danh mục.",
+    "package.description": "DSL bảng cơ sở dữ liệu, môi trường chạy Kysely và bộ đánh giá của 80|20",
+    "programs.sql.description": "Chạy SQL trên cơ sở dữ liệu hệ thống",
+    "programs.tables-list.description": "Liệt kê bảng cơ sở dữ liệu",
+    "programs.tables-sync.description": "Đồng bộ bảng cơ sở dữ liệu",
+    "programs.tables-sync-all.description": "Đồng bộ tất cả bảng cơ sở dữ liệu đã kích hoạt",
+    "programs.tables-trim.description": "Dọn vĩnh viễn đối tượng cơ sở dữ liệu ngừng sử dụng",
+    "programs.tables-compare.description": "So sánh bảng với định nghĩa đã kích hoạt",
+    "programs.tables-definitions.description": "Liệt kê định nghĩa bảng đã kích hoạt",
+    "programs.check.description": "Kiểm tra cơ sở dữ liệu hệ thống",
+    "programs.tables-inspect.description": "Kiểm tra bảng cơ sở dữ liệu",
+    "validation.decimal": "Nhập số thập phân có đúng {scale} chữ số sau dấu thập phân và tổng tối đa {precision} chữ số.",
+    "fields.value": "Giá trị"
+  }
+}

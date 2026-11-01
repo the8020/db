@@ -1,0 +1,24 @@
+{
+  "name": "Українська",
+  "texts": {
+    "fields.name": "Назва",
+    "fields.the_name_or_meaning_of_this_choice": "Назва або значення цього варіанта.",
+    "fields.amount": "Сума",
+    "table.database_table": "Таблиця бази даних",
+    "table.choose_a_table_by_its_name_or": "Виберіть таблицю за назвою або пакетом-власником. Відкрийте її, щоб переглянути рядки та поля.",
+    "table.status": "Статус",
+    "table.the_table_s_current_catalog_state": "Поточний стан таблиці в каталозі.",
+    "package.description": "DSL таблиць бази даних, середовище Kysely та обробник визначень 80|20",
+    "programs.sql.description": "Виконує SQL у системній базі даних",
+    "programs.tables-list.description": "Показує таблиці бази даних",
+    "programs.tables-sync.description": "Синхронізує таблицю бази даних",
+    "programs.tables-sync-all.description": "Синхронізує всі активовані таблиці бази даних",
+    "programs.tables-trim.description": "Безповоротно видаляє виведені з використання об’єкти бази даних",
+    "programs.tables-compare.description": "Порівнює таблицю з її активованим визначенням",
+    "programs.tables-definitions.description": "Показує активовані визначення таблиць",
+    "programs.check.description": "Перевіряє системну базу даних",
+    "programs.tables-inspect.description": "Показує відомості про таблицю бази даних",
+    "validation.decimal": "Введіть десяткове число. Кількість знаків після коми: {scale}; максимальна кількість цифр: {precision}.",
+    "fields.value": "Значення"
+  }
+}

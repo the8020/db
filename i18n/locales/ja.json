@@ -1,0 +1,24 @@
+{
+  "name": "日本語",
+  "texts": {
+    "fields.name": "名前",
+    "fields.the_name_or_meaning_of_this_choice": "この選択肢の名前または意味。",
+    "fields.amount": "金額",
+    "table.database_table": "データベーステーブル",
+    "table.choose_a_table_by_its_name_or": "名前または所有パッケージからテーブルを選択します。開くと行の参照やフィールドの確認ができます。",
+    "table.status": "状態",
+    "table.the_table_s_current_catalog_state": "カタログ内のテーブルの現在の状態。",
+    "package.description": "80|20 のデータベーステーブル DSL、Kysely ランタイム、評価機能",
+    "programs.sql.description": "システムデータベースでの SQL 実行",
+    "programs.tables-list.description": "データベーステーブルの一覧",
+    "programs.tables-sync.description": "データベーステーブルの同期",
+    "programs.tables-sync-all.description": "すべての有効化済みデータベーステーブルの同期",
+    "programs.tables-trim.description": "廃止済みデータベースオブジェクトの完全削除",
+    "programs.tables-compare.description": "テーブルと有効化済み定義の比較",
+    "programs.tables-definitions.description": "有効化済みテーブル定義の一覧",
+    "programs.check.description": "システムデータベースの確認",
+    "programs.tables-inspect.description": "データベーステーブルの確認",
+    "validation.decimal": "小数点以下をちょうど {scale} 桁、総桁数を最大 {precision} 桁にしてください。",
+    "fields.value": "値"
+  }
+}

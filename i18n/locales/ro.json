@@ -1,0 +1,24 @@
+{
+  "name": "Română",
+  "texts": {
+    "fields.name": "Nume",
+    "fields.the_name_or_meaning_of_this_choice": "Numele sau semnificația acestei opțiuni.",
+    "fields.amount": "Sumă",
+    "table.database_table": "Tabel din baza de date",
+    "table.choose_a_table_by_its_name_or": "Alegeți un tabel după nume sau după pachetul căruia îi aparține. Deschideți-l pentru a consulta rândurile și câmpurile.",
+    "table.status": "Stare",
+    "table.the_table_s_current_catalog_state": "Starea curentă a tabelului în catalog.",
+    "package.description": "DSL pentru tabele de baze de date, runtime Kysely și evaluator pentru 80|20",
+    "programs.sql.description": "Execută SQL în baza de date a sistemului",
+    "programs.tables-list.description": "Listează tabelele bazei de date",
+    "programs.tables-sync.description": "Sincronizează un tabel din baza de date",
+    "programs.tables-sync-all.description": "Sincronizează toate tabelele activate din baza de date",
+    "programs.tables-trim.description": "Elimină definitiv obiectele retrase din baza de date",
+    "programs.tables-compare.description": "Compară un tabel cu definiția sa activată",
+    "programs.tables-definitions.description": "Listează definițiile activate ale tabelelor",
+    "programs.check.description": "Verifică baza de date a sistemului",
+    "programs.tables-inspect.description": "Inspectează un tabel din baza de date",
+    "validation.decimal": "Introduceți un număr zecimal cu exact {scale} zecimale și cel mult {precision} cifre în total.",
+    "fields.value": "Valoare"
+  }
+}

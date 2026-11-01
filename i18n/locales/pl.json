@@ -1,0 +1,24 @@
+{
+  "name": "Polski",
+  "texts": {
+    "fields.name": "Nazwa",
+    "fields.the_name_or_meaning_of_this_choice": "Nazwa lub znaczenie tej opcji.",
+    "fields.amount": "Kwota",
+    "table.database_table": "Tabela bazy danych",
+    "table.choose_a_table_by_its_name_or": "Wybierz tabelę według nazwy lub pakietu, do którego należy. Otwórz ją, aby przeglądać wiersze i pola.",
+    "table.status": "Stan",
+    "table.the_table_s_current_catalog_state": "Bieżący stan tabeli w katalogu.",
+    "package.description": "DSL tabel bazy danych, środowisko Kysely i ewaluator 80|20",
+    "programs.sql.description": "Wykonuje SQL w bazie danych systemu",
+    "programs.tables-list.description": "Wyświetla tabele bazy danych",
+    "programs.tables-sync.description": "Synchronizuje tabelę bazy danych",
+    "programs.tables-sync-all.description": "Synchronizuje wszystkie aktywowane tabele bazy danych",
+    "programs.tables-trim.description": "Trwale usuwa wycofane obiekty bazy danych",
+    "programs.tables-compare.description": "Porównuje tabelę z jej aktywowaną definicją",
+    "programs.tables-definitions.description": "Wyświetla aktywowane definicje tabel",
+    "programs.check.description": "Sprawdza bazę danych systemu",
+    "programs.tables-inspect.description": "Sprawdza tabelę bazy danych",
+    "validation.decimal": "Wprowadź liczbę dziesiętną. Wymagana liczba miejsc po przecinku: {scale}; maksymalna liczba cyfr łącznie: {precision}.",
+    "fields.value": "Wartość"
+  }
+}

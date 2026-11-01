@@ -1,0 +1,24 @@
+{
+  "name": "Français",
+  "texts": {
+    "fields.name": "Nom",
+    "fields.the_name_or_meaning_of_this_choice": "Le nom ou la signification de ce choix.",
+    "fields.amount": "Montant",
+    "table.database_table": "Table de base de données",
+    "table.choose_a_table_by_its_name_or": "Choisissez une table par son nom ou son paquet. Ouvrez-la pour parcourir ses lignes et examiner ses champs.",
+    "table.status": "État",
+    "table.the_table_s_current_catalog_state": "État actuel de la table dans le catalogue.",
+    "package.description": "DSL de tables, environnement Kysely et évaluateur de base de données pour 80|20",
+    "programs.sql.description": "Exécuter du SQL sur la base de données système",
+    "programs.tables-list.description": "Lister les tables de la base de données",
+    "programs.tables-sync.description": "Synchroniser une table de base de données",
+    "programs.tables-sync-all.description": "Synchroniser toutes les tables de base de données activées",
+    "programs.tables-trim.description": "Supprimer définitivement les objets de base de données retirés",
+    "programs.tables-compare.description": "Comparer une table à sa définition activée",
+    "programs.tables-definitions.description": "Lister les définitions de tables activées",
+    "programs.check.description": "Vérifier la base de données système",
+    "programs.tables-inspect.description": "Examiner une table de base de données",
+    "validation.decimal": "Saisissez un nombre avec exactement {scale} décimales et au plus {precision} chiffres au total.",
+    "fields.value": "Valeur"
+  }
+}

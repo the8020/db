@@ -1,0 +1,24 @@
+{
+  "name": "Deutsch",
+  "texts": {
+    "fields.name": "Name",
+    "fields.the_name_or_meaning_of_this_choice": "Der Name oder die Bedeutung dieser Auswahl.",
+    "fields.amount": "Betrag",
+    "table.database_table": "Datenbanktabelle",
+    "table.choose_a_table_by_its_name_or": "Wählen Sie eine Tabelle anhand ihres Namens oder zugehörigen Pakets. Öffnen Sie sie, um Zeilen zu durchsuchen und ihre Felder zu prüfen.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Der aktuelle Katalogzustand der Tabelle.",
+    "package.description": "80|20 Tabellendefinitionssprache, Kysely-Laufzeit und Auswertung",
+    "programs.sql.description": "SQL auf der Systemdatenbank ausführen",
+    "programs.tables-list.description": "Datenbanktabellen auflisten",
+    "programs.tables-sync.description": "Eine Datenbanktabelle synchronisieren",
+    "programs.tables-sync-all.description": "Alle aktivierten Datenbanktabellen synchronisieren",
+    "programs.tables-trim.description": "Stillgelegte Datenbankobjekte endgültig entfernen",
+    "programs.tables-compare.description": "Eine Tabelle mit ihrer aktivierten Definition vergleichen",
+    "programs.tables-definitions.description": "Aktivierte Tabellendefinitionen auflisten",
+    "programs.check.description": "Die Systemdatenbank prüfen",
+    "programs.tables-inspect.description": "Eine Datenbanktabelle prüfen",
+    "validation.decimal": "Geben Sie eine Dezimalzahl mit genau {scale} Nachkommastellen und insgesamt höchstens {precision} Ziffern ein.",
+    "fields.value": "Wert"
+  }
+}

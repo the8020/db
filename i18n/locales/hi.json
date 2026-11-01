@@ -1,0 +1,24 @@
+{
+  "name": "हिन्दी",
+  "texts": {
+    "fields.name": "नाम",
+    "fields.the_name_or_meaning_of_this_choice": "इस विकल्प का नाम या अर्थ।",
+    "fields.amount": "राशि",
+    "table.database_table": "डेटाबेस तालिका",
+    "table.choose_a_table_by_its_name_or": "नाम या स्वामी पैकेज से तालिका चुनें। पंक्तियाँ और फ़ील्ड देखने के लिए खोलें।",
+    "table.status": "स्थिति",
+    "table.the_table_s_current_catalog_state": "तालिका की वर्तमान कैटलॉग स्थिति।",
+    "package.description": "80|20 डेटाबेस तालिका DSL, Kysely रनटाइम और मूल्यांकनकर्ता",
+    "programs.sql.description": "सिस्टम डेटाबेस पर SQL चलाएँ",
+    "programs.tables-list.description": "डेटाबेस तालिकाओं की सूची दिखाएँ",
+    "programs.tables-sync.description": "डेटाबेस तालिका सिंक करें",
+    "programs.tables-sync-all.description": "सभी सक्रिय डेटाबेस तालिकाएँ सिंक करें",
+    "programs.tables-trim.description": "उपयोग से हटाए गए डेटाबेस ऑब्जेक्ट स्थायी रूप से छाँटें",
+    "programs.tables-compare.description": "तालिका की उसकी सक्रिय परिभाषा से तुलना करें",
+    "programs.tables-definitions.description": "सक्रिय तालिका परिभाषाओं की सूची दिखाएँ",
+    "programs.check.description": "सिस्टम डेटाबेस जाँचें",
+    "programs.tables-inspect.description": "डेटाबेस तालिका देखें",
+    "validation.decimal": "ठीक {scale} दशमलव स्थानों और अधिकतम {precision} कुल अंकों वाला दशमलव दर्ज करें।",
+    "fields.value": "मान"
+  }
+}

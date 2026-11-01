@@ -1,0 +1,24 @@
+{
+  "name": "Русский",
+  "texts": {
+    "fields.name": "Название",
+    "fields.the_name_or_meaning_of_this_choice": "Название или значение этого варианта.",
+    "fields.amount": "Сумма",
+    "table.database_table": "Таблица базы данных",
+    "table.choose_a_table_by_its_name_or": "Выберите таблицу по имени или пакету-владельцу. Откройте её для просмотра строк и полей.",
+    "table.status": "Статус",
+    "table.the_table_s_current_catalog_state": "Текущее состояние таблицы в каталоге.",
+    "package.description": "DSL таблиц базы данных, среда Kysely и обработчик определений 80|20",
+    "programs.sql.description": "Выполняет SQL в системной базе данных",
+    "programs.tables-list.description": "Показывает таблицы базы данных",
+    "programs.tables-sync.description": "Синхронизирует таблицу базы данных",
+    "programs.tables-sync-all.description": "Синхронизирует все активированные таблицы базы данных",
+    "programs.tables-trim.description": "Безвозвратно удаляет выведенные из использования объекты базы данных",
+    "programs.tables-compare.description": "Сравнивает таблицу с её активированным определением",
+    "programs.tables-definitions.description": "Показывает активированные определения таблиц",
+    "programs.check.description": "Проверяет системную базу данных",
+    "programs.tables-inspect.description": "Показывает сведения о таблице базы данных",
+    "validation.decimal": "Введите десятичное число. Число знаков после запятой: {scale}; максимальное число цифр: {precision}.",
+    "fields.value": "Значение"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Dansk",
+  "texts": {
+    "fields.name": "Navn",
+    "fields.the_name_or_meaning_of_this_choice": "Navnet på eller betydningen af dette valg.",
+    "fields.amount": "Beløb",
+    "table.database_table": "Databasetabel",
+    "table.choose_a_table_by_its_name_or": "Vælg en tabel efter navn eller ejerpakke. Åbn den for at se rækker og undersøge dens felter.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Tabellens aktuelle tilstand i kataloget.",
+    "package.description": "80|20-DSL til databasetabeller, Kysely-runtime og evaluering",
+    "programs.sql.description": "Kør SQL mod systemdatabasen",
+    "programs.tables-list.description": "Vis databasetabeller",
+    "programs.tables-sync.description": "Synkroniser en databasetabel",
+    "programs.tables-sync-all.description": "Synkroniser alle aktiverede databasetabeller",
+    "programs.tables-trim.description": "Fjern udfasede databaseobjekter permanent",
+    "programs.tables-compare.description": "Sammenlign en tabel med dens aktiverede definition",
+    "programs.tables-definitions.description": "Vis aktiverede tabeldefinitioner",
+    "programs.check.description": "Kontroller systemdatabasen",
+    "programs.tables-inspect.description": "Undersøg en databasetabel",
+    "validation.decimal": "Angiv et decimaltal med præcis {scale} decimaler og højst {precision} cifre i alt.",
+    "fields.value": "Værdi"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Suomi",
+  "texts": {
+    "fields.name": "Nimi",
+    "fields.the_name_or_meaning_of_this_choice": "Valinnan nimi tai merkitys.",
+    "fields.amount": "Määrä",
+    "table.database_table": "Tietokantataulu",
+    "table.choose_a_table_by_its_name_or": "Valitse taulu nimellä tai omistavan paketin perusteella. Avaa se selataksesi rivejä ja tarkastellaksesi kenttiä.",
+    "table.status": "Tila",
+    "table.the_table_s_current_catalog_state": "Taulun nykyinen tila luettelossa.",
+    "package.description": "80|20-tietokantataulujen DSL, Kysely-ajoympäristö ja arviointi",
+    "programs.sql.description": "Suorita SQL järjestelmätietokannassa",
+    "programs.tables-list.description": "Luettele tietokantataulut",
+    "programs.tables-sync.description": "Synkronoi tietokantataulu",
+    "programs.tables-sync-all.description": "Synkronoi kaikki aktivoidut tietokantataulut",
+    "programs.tables-trim.description": "Poista käytöstä poistetut tietokantaobjektit pysyvästi",
+    "programs.tables-compare.description": "Vertaa taulua sen aktivoituun määrittelyyn",
+    "programs.tables-definitions.description": "Luettele aktivoidut taulumäärittelyt",
+    "programs.check.description": "Tarkista järjestelmätietokanta",
+    "programs.tables-inspect.description": "Tarkastele tietokantataulua",
+    "validation.decimal": "Anna desimaaliluku, jossa on täsmälleen {scale} desimaalia ja yhteensä enintään {precision} numeroa.",
+    "fields.value": "Arvo"
+  }
+}

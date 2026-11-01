@@ -1,0 +1,24 @@
+{
+  "name": "Magyar",
+  "texts": {
+    "fields.name": "Név",
+    "fields.the_name_or_meaning_of_this_choice": "A választási lehetőség neve vagy jelentése.",
+    "fields.amount": "Összeg",
+    "table.database_table": "Adatbázistábla",
+    "table.choose_a_table_by_its_name_or": "Válasszon táblát a neve vagy tulajdonos csomagja alapján. Megnyitásával böngészheti a sorokat és megtekintheti a mezőket.",
+    "table.status": "Állapot",
+    "table.the_table_s_current_catalog_state": "A tábla jelenlegi állapota a katalógusban.",
+    "package.description": "80|20 adatbázistábla-DSL, Kysely-futtatókörnyezet és kiértékelő",
+    "programs.sql.description": "SQL futtatása a rendszeradatbázison",
+    "programs.tables-list.description": "Adatbázistáblák listázása",
+    "programs.tables-sync.description": "Adatbázistábla szinkronizálása",
+    "programs.tables-sync-all.description": "Összes aktivált adatbázistábla szinkronizálása",
+    "programs.tables-trim.description": "Kivezetett adatbázis-objektumok végleges törlése",
+    "programs.tables-compare.description": "Tábla összehasonlítása az aktivált definíciójával",
+    "programs.tables-definitions.description": "Aktivált tábladefiníciók listázása",
+    "programs.check.description": "Rendszeradatbázis ellenőrzése",
+    "programs.tables-inspect.description": "Adatbázistábla vizsgálata",
+    "validation.decimal": "Pontosan {scale} tizedesjegyű, összesen legfeljebb {precision} számjegyből álló tizedes számot adjon meg.",
+    "fields.value": "Érték"
+  }
+}

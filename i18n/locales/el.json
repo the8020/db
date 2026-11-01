@@ -1,0 +1,24 @@
+{
+  "name": "Ελληνικά",
+  "texts": {
+    "fields.name": "Όνομα",
+    "fields.the_name_or_meaning_of_this_choice": "Το όνομα ή η σημασία αυτής της επιλογής.",
+    "fields.amount": "Ποσό",
+    "table.database_table": "Πίνακας βάσης δεδομένων",
+    "table.choose_a_table_by_its_name_or": "Επιλέξτε πίνακα βάσει ονόματος ή πακέτου στο οποίο ανήκει. Ανοίξτε τον για να δείτε τις γραμμές και τα πεδία του.",
+    "table.status": "Κατάσταση",
+    "table.the_table_s_current_catalog_state": "Η τρέχουσα κατάσταση του πίνακα στον κατάλογο.",
+    "package.description": "DSL πινάκων βάσης δεδομένων, περιβάλλον εκτέλεσης Kysely και αξιολογητής του 80|20",
+    "programs.sql.description": "Εκτέλεση SQL στη βάση δεδομένων του συστήματος",
+    "programs.tables-list.description": "Λίστα πινάκων βάσης δεδομένων",
+    "programs.tables-sync.description": "Συγχρονισμός πίνακα βάσης δεδομένων",
+    "programs.tables-sync-all.description": "Συγχρονισμός όλων των ενεργοποιημένων πινάκων βάσης δεδομένων",
+    "programs.tables-trim.description": "Οριστική διαγραφή αποσυρμένων αντικειμένων βάσης δεδομένων",
+    "programs.tables-compare.description": "Σύγκριση πίνακα με τον ενεργοποιημένο ορισμό του",
+    "programs.tables-definitions.description": "Λίστα ενεργοποιημένων ορισμών πινάκων",
+    "programs.check.description": "Έλεγχος της βάσης δεδομένων του συστήματος",
+    "programs.tables-inspect.description": "Επιθεώρηση πίνακα βάσης δεδομένων",
+    "validation.decimal": "Εισαγάγετε δεκαδικό αριθμό με ακριβώς {scale} δεκαδικά ψηφία και έως {precision} ψηφία συνολικά.",
+    "fields.value": "Τιμή"
+  }
+}

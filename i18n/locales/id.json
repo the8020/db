@@ -1,0 +1,24 @@
+{
+  "name": "Bahasa Indonesia",
+  "texts": {
+    "fields.name": "Nama",
+    "fields.the_name_or_meaning_of_this_choice": "Nama atau arti pilihan ini.",
+    "fields.amount": "Jumlah",
+    "table.database_table": "Tabel basis data",
+    "table.choose_a_table_by_its_name_or": "Pilih tabel berdasarkan nama atau paket pemiliknya. Buka untuk menjelajahi baris dan memeriksa field.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Status katalog tabel saat ini.",
+    "package.description": "DSL tabel basis data, runtime Kysely, dan evaluator 80|20",
+    "programs.sql.description": "Jalankan SQL pada basis data sistem",
+    "programs.tables-list.description": "Daftar tabel basis data",
+    "programs.tables-sync.description": "Sinkronkan tabel basis data",
+    "programs.tables-sync-all.description": "Sinkronkan semua tabel basis data aktif",
+    "programs.tables-trim.description": "Pangkas objek basis data yang dihentikan secara permanen",
+    "programs.tables-compare.description": "Bandingkan tabel dengan definisi aktifnya",
+    "programs.tables-definitions.description": "Daftar definisi tabel aktif",
+    "programs.check.description": "Periksa basis data sistem",
+    "programs.tables-inspect.description": "Periksa tabel basis data",
+    "validation.decimal": "Masukkan desimal dengan tepat {scale} angka desimal dan maksimal {precision} digit total.",
+    "fields.value": "Nilai"
+  }
+}

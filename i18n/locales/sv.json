@@ -1,0 +1,24 @@
+{
+  "name": "Svenska",
+  "texts": {
+    "fields.name": "Namn",
+    "fields.the_name_or_meaning_of_this_choice": "Namnet på eller betydelsen av detta val.",
+    "fields.amount": "Belopp",
+    "table.database_table": "Databastabell",
+    "table.choose_a_table_by_its_name_or": "Välj en tabell efter namn eller ägande paket. Öppna den för att bläddra bland rader och granska fälten.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "Tabellens aktuella katalogtillstånd.",
+    "package.description": "80|20-DSL för databastabeller, Kysely-körtid och utvärderare",
+    "programs.sql.description": "Kör SQL mot systemdatabasen",
+    "programs.tables-list.description": "Lista databastabeller",
+    "programs.tables-sync.description": "Synkronisera en databastabell",
+    "programs.tables-sync-all.description": "Synkronisera alla aktiverade databastabeller",
+    "programs.tables-trim.description": "Ta bort utfasade databasobjekt permanent",
+    "programs.tables-compare.description": "Jämför en tabell med dess aktiverade definition",
+    "programs.tables-definitions.description": "Lista aktiverade tabelldefinitioner",
+    "programs.check.description": "Kontrollera systemdatabasen",
+    "programs.tables-inspect.description": "Granska en databastabell",
+    "validation.decimal": "Ange ett decimaltal med exakt {scale} decimaler och högst {precision} siffror totalt.",
+    "fields.value": "Värde"
+  }
+}

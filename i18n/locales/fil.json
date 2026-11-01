@@ -1,0 +1,24 @@
+{
+  "name": "Filipino",
+  "texts": {
+    "fields.name": "Pangalan",
+    "fields.the_name_or_meaning_of_this_choice": "Pangalan o kahulugan ng pagpipiliang ito.",
+    "fields.amount": "Halaga",
+    "table.database_table": "Talahanayan ng database",
+    "table.choose_a_table_by_its_name_or": "Pumili ng talahanayan ayon sa pangalan o package na may-ari. Buksan para tingnan ang mga hilera at suriin ang mga field.",
+    "table.status": "Katayuan",
+    "table.the_table_s_current_catalog_state": "Kasalukuyang estado ng talahanayan sa katalogo.",
+    "package.description": "DSL ng talahanayan ng database, runtime ng Kysely, at evaluator ng 80|20",
+    "programs.sql.description": "Patakbuhin ang SQL sa database ng system",
+    "programs.tables-list.description": "Ilista ang mga talahanayan ng database",
+    "programs.tables-sync.description": "Isabay ang talahanayan ng database",
+    "programs.tables-sync-all.description": "Isabay ang lahat ng na-activate na talahanayan ng database",
+    "programs.tables-trim.description": "Permanenteng putulin ang mga object ng database na hindi na ginagamit",
+    "programs.tables-compare.description": "Ihambing ang talahanayan sa na-activate nitong depinisyon",
+    "programs.tables-definitions.description": "Ilista ang mga na-activate na depinisyon ng talahanayan",
+    "programs.check.description": "Suriin ang database ng system",
+    "programs.tables-inspect.description": "Suriin ang talahanayan ng database",
+    "validation.decimal": "Maglagay ng decimal na may eksaktong {scale} decimal place at hanggang {precision} kabuuang digit.",
+    "fields.value": "Halaga"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Nederlands",
+  "texts": {
+    "fields.name": "Naam",
+    "fields.the_name_or_meaning_of_this_choice": "De naam of betekenis van deze keuze.",
+    "fields.amount": "Bedrag",
+    "table.database_table": "Databasetabel",
+    "table.choose_a_table_by_its_name_or": "Kies een tabel op naam of bijbehorend pakket. Open deze om rijen en velden te bekijken.",
+    "table.status": "Status",
+    "table.the_table_s_current_catalog_state": "De huidige catalogusstatus van de tabel.",
+    "package.description": "Databasetabel-DSL, Kysely-runtime en evaluator van 80|20",
+    "programs.sql.description": "SQL uitvoeren op de systeemdatabase",
+    "programs.tables-list.description": "Databasetabellen weergeven",
+    "programs.tables-sync.description": "Een databasetabel synchroniseren",
+    "programs.tables-sync-all.description": "Alle geactiveerde databasetabellen synchroniseren",
+    "programs.tables-trim.description": "Uitgefaseerde databaseobjecten definitief verwijderen",
+    "programs.tables-compare.description": "Een tabel met de geactiveerde definitie vergelijken",
+    "programs.tables-definitions.description": "Geactiveerde tabeldefinities weergeven",
+    "programs.check.description": "De systeemdatabase controleren",
+    "programs.tables-inspect.description": "Een databasetabel bekijken",
+    "validation.decimal": "Voer een decimaal in met precies {scale} decimalen en maximaal {precision} cijfers in totaal.",
+    "fields.value": "Waarde"
+  }
+}

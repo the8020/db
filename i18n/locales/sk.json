@@ -1,0 +1,24 @@
+{
+  "name": "Slovenčina",
+  "texts": {
+    "fields.name": "Názov",
+    "fields.the_name_or_meaning_of_this_choice": "Názov alebo význam tejto voľby.",
+    "fields.amount": "Suma",
+    "table.database_table": "Databázová tabuľka",
+    "table.choose_a_table_by_its_name_or": "Vyberte tabuľku podľa názvu alebo balíčka. Otvorte ju na prehliadanie riadkov a polí.",
+    "table.status": "Stav",
+    "table.the_table_s_current_catalog_state": "Aktuálny stav tabuľky v katalógu.",
+    "package.description": "DSL databázových tabuliek, behová vrstva Kysely a vyhodnocovač 80|20",
+    "programs.sql.description": "Spúšťanie SQL nad systémovou databázou",
+    "programs.tables-list.description": "Zoznam databázových tabuliek",
+    "programs.tables-sync.description": "Synchronizácia databázovej tabuľky",
+    "programs.tables-sync-all.description": "Synchronizácia všetkých aktivovaných databázových tabuliek",
+    "programs.tables-trim.description": "Trvalé odstránenie vyradených databázových objektov",
+    "programs.tables-compare.description": "Porovnanie tabuľky s aktivovanou definíciou",
+    "programs.tables-definitions.description": "Zoznam aktivovaných definícií tabuliek",
+    "programs.check.description": "Kontrola systémovej databázy",
+    "programs.tables-inspect.description": "Prehliadanie databázovej tabuľky",
+    "validation.decimal": "Zadajte číslo s presným počtom desatinných miest {scale} a celkovo najviac {precision} číslicami.",
+    "fields.value": "Hodnota"
+  }
+}

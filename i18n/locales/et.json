@@ -1,0 +1,24 @@
+{
+  "name": "Eesti",
+  "texts": {
+    "fields.name": "Nimi",
+    "fields.the_name_or_meaning_of_this_choice": "Selle valiku nimi või tähendus.",
+    "fields.amount": "Summa",
+    "table.database_table": "Andmebaasitabel",
+    "table.choose_a_table_by_its_name_or": "Vali tabel nime või omanikpaketi järgi. Ava see ridade sirvimiseks ja väljade vaatamiseks.",
+    "table.status": "Olek",
+    "table.the_table_s_current_catalog_state": "Tabeli praegune olek kataloogis.",
+    "package.description": "80|20 andmebaasitabelite DSL, Kysely käituskeskkond ja hindaja",
+    "programs.sql.description": "Käivita SQL süsteemi andmebaasis",
+    "programs.tables-list.description": "Loetle andmebaasitabelid",
+    "programs.tables-sync.description": "Sünkrooni andmebaasitabel",
+    "programs.tables-sync-all.description": "Sünkrooni kõik aktiveeritud andmebaasitabelid",
+    "programs.tables-trim.description": "Eemalda kasutusest kõrvaldatud andmebaasiobjektid jäädavalt",
+    "programs.tables-compare.description": "Võrdle tabelit selle aktiveeritud definitsiooniga",
+    "programs.tables-definitions.description": "Loetle aktiveeritud tabelidefinitsioonid",
+    "programs.check.description": "Kontrolli süsteemi andmebaasi",
+    "programs.tables-inspect.description": "Vaata andmebaasitabelit",
+    "validation.decimal": "Sisesta kümnendarv täpselt {scale} komakoha ja kokku kuni {precision} numbriga.",
+    "fields.value": "Väärtus"
+  }
+}

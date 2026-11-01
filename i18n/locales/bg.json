@@ -1,0 +1,24 @@
+{
+  "name": "Български",
+  "texts": {
+    "fields.name": "Име",
+    "fields.the_name_or_meaning_of_this_choice": "Името или значението на този избор.",
+    "fields.amount": "Сума",
+    "table.database_table": "Таблица в базата данни",
+    "table.choose_a_table_by_its_name_or": "Изберете таблица по име или пакет собственик. Отворете я, за да разгледате редовете и полетата ѝ.",
+    "table.status": "Състояние",
+    "table.the_table_s_current_catalog_state": "Текущото състояние на таблицата в каталога.",
+    "package.description": "DSL за таблици, среда Kysely и оценител на 80|20",
+    "programs.sql.description": "Изпълнява SQL в системната база данни",
+    "programs.tables-list.description": "Показва таблиците в базата данни",
+    "programs.tables-sync.description": "Синхронизира таблица в базата данни",
+    "programs.tables-sync-all.description": "Синхронизира всички активирани таблици в базата данни",
+    "programs.tables-trim.description": "Премахва окончателно изведени от употреба обекти от базата данни",
+    "programs.tables-compare.description": "Сравнява таблица с активираното ѝ определение",
+    "programs.tables-definitions.description": "Показва активираните определения на таблици",
+    "programs.check.description": "Проверява системната база данни",
+    "programs.tables-inspect.description": "Преглежда таблица в базата данни",
+    "validation.decimal": "Въведете десетично число с точно {scale} знака след запетаята и най-много {precision} цифри общо.",
+    "fields.value": "Стойност"
+  }
+}

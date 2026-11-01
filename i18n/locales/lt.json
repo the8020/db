@@ -1,0 +1,24 @@
+{
+  "name": "Lietuvių",
+  "texts": {
+    "fields.name": "Pavadinimas",
+    "fields.the_name_or_meaning_of_this_choice": "Šio pasirinkimo pavadinimas arba reikšmė.",
+    "fields.amount": "Suma",
+    "table.database_table": "Duomenų bazės lentelė",
+    "table.choose_a_table_by_its_name_or": "Pasirinkite lentelę pagal pavadinimą arba jai priklausantį paketą. Atverkite ją, kad peržiūrėtumėte eilutes ir laukus.",
+    "table.status": "Būsena",
+    "table.the_table_s_current_catalog_state": "Dabartinė lentelės būsena kataloge.",
+    "package.description": "80|20 duomenų bazės lentelių DSL, Kysely vykdymo aplinka ir vertintuvas",
+    "programs.sql.description": "Vykdyti SQL sisteminėje duomenų bazėje",
+    "programs.tables-list.description": "Rodyti duomenų bazės lenteles",
+    "programs.tables-sync.description": "Sinchronizuoti duomenų bazės lentelę",
+    "programs.tables-sync-all.description": "Sinchronizuoti visas aktyvintas duomenų bazės lenteles",
+    "programs.tables-trim.description": "Visam laikui pašalinti nebenaudojamus duomenų bazės objektus",
+    "programs.tables-compare.description": "Palyginti lentelę su jos aktyvinta apibrėžtimi",
+    "programs.tables-definitions.description": "Rodyti aktyvintas lentelių apibrėžtis",
+    "programs.check.description": "Tikrinti sisteminę duomenų bazę",
+    "programs.tables-inspect.description": "Peržiūrėti duomenų bazės lentelę",
+    "validation.decimal": "Įveskite dešimtainį skaičių su tiksliai {scale} skaitmenimis po kablelio ir ne daugiau kaip {precision} skaitmenų iš viso.",
+    "fields.value": "Reikšmė"
+  }
+}

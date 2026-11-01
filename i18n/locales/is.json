@@ -1,0 +1,24 @@
+{
+  "name": "Íslenska",
+  "texts": {
+    "fields.name": "Nafn",
+    "fields.the_name_or_meaning_of_this_choice": "Nafn eða merking þessa valkosts.",
+    "fields.amount": "Upphæð",
+    "table.database_table": "Gagnagrunnstafla",
+    "table.choose_a_table_by_its_name_or": "Veldu töflu eftir nafni eða eiganda-pakka. Opnaðu hana til að skoða raðir og reiti.",
+    "table.status": "Staða",
+    "table.the_table_s_current_catalog_state": "Núverandi staða töflunnar í skránni.",
+    "package.description": "80|20-DSL fyrir gagnagrunnstöflur, Kysely-keyrslukerfi og matskerfi",
+    "programs.sql.description": "Keyra SQL á kerfisgagnagrunninum",
+    "programs.tables-list.description": "Birta gagnagrunnstöflur",
+    "programs.tables-sync.description": "Samstilla gagnagrunnstöflu",
+    "programs.tables-sync-all.description": "Samstilla allar virkjaðar gagnagrunnstöflur",
+    "programs.tables-trim.description": "Fjarlægja aflögð gagnagrunnsatriði varanlega",
+    "programs.tables-compare.description": "Bera töflu saman við virkjaða skilgreiningu hennar",
+    "programs.tables-definitions.description": "Birta virkjaðar töfluskilgreiningar",
+    "programs.check.description": "Athuga kerfisgagnagrunninn",
+    "programs.tables-inspect.description": "Skoða gagnagrunnstöflu",
+    "validation.decimal": "Sláðu inn tugabrot með nákvæmlega {scale} aukastöfum og að hámarki {precision} tölustöfum alls.",
+    "fields.value": "Gildi"
+  }
+}
