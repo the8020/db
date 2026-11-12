@@ -44,3 +44,9 @@ export type {
   Updateable,
 } from "/p/the8020/db/kysely.ts";
 export { sql } from "/p/the8020/db/kysely.ts";
+export {
+  type Selection,
+  type SelectionOption,
+  selectionSchema,
+} from "./selection.ts";
+export { whereSelection } from "./selection_query.ts";

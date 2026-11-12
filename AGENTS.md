@@ -239,6 +239,24 @@ below.
   Kysely runtime to trusted consumers of the raw kernel database API.
 - Table helpers return ordinary Kysely builders after the first call. Direct
   Kysely use remains available through `db`.
+- `selection.ts` owns serializable `{sign: "I" | "E", option, low, high?}`
+  arrays and `selectionSchema(scalar)`. EQ/NE accept null only for nullable
+  fields; ordered comparisons and inclusive BT require typed non-null endpoints.
+  CP is text-only: `*`/`?` match any sequence/one character, backslash quotes
+  the next character, trailing escapes reject, and SQL `%`/`_` stay literal.
+  Matching uses each backend's `lower` and collation rules. NE is the two-valued
+  complement of EQ, including null; other comparisons never match null.
+- `whereSelection(query, "alias.column", originalScalar, criteria)` returns an
+  ordinary Kysely select builder: empty is unrestricted, includes are ORed (or
+  unrestricted when absent), then every matching exclusion is removed. Multiple
+  calls combine with AND. Column references must be qualified, author-selected
+  typed Kysely references, never request data; `selection_values` is reserved.
+  Bound JSON rowsets keep parameter and expression counts independent of entry
+  count on SQLite/PostgreSQL. Equality uses an uncorrelated IN set; other
+  operators use EXISTS. Exact decimal endpoints use scaled integer storage.
+  Generic per-row EXISTS work for many distinct ranges/patterns remains
+  dependent on the database plan; no query-size or result truncation is
+  performed.
 - Runtime database calls use the package-neutral `@the8020/kernel` bridge and
   never receive backend credentials. The non-secret backend name is injected
   before module import so compiler selection performs no bootstrap callback.
@@ -301,6 +319,10 @@ below.
   explicitly asks for onboarding help.
 
 # Verification
+
+- `selection_test.ts` checks shared typed criteria, actual parameterized SQLite
+  results including 6,000 entries and exact decimal storage, and PostgreSQL
+  compilation. Compilation coverage is not live PostgreSQL verification.
 
 - `deno task check` formats, lints, and type-checks the package.
 - `deno task test` covers descriptors, codecs, typing, helpers, the remote

@@ -169,7 +169,7 @@ export function multipleValues(schema: z.ZodType): MultipleValues | undefined {
     const element = inner.element as z.ZodType;
     const value = fieldSchemas(element).at(-1)!;
     return value instanceof z.ZodString || value instanceof z.ZodNumber ||
-        value instanceof z.ZodEnum
+        value instanceof z.ZodEnum || value instanceof z.ZodBoolean
       ? { kind: "array", element }
       : undefined;
   }
