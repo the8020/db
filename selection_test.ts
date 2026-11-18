@@ -223,3 +223,23 @@ Deno.test("PostgreSQL selections compile with bound JSON and typed extraction", 
     await database.destroy();
   }
 });
+
+Deno.test("selection endpoints preserve authored errors and use the outer error map for defaults", () => {
+  const parse = (scalar: z.ZodType) =>
+    selectionSchema(scalar).safeParse([
+      criterion("EQ", "a"),
+    ], { error: () => "Localized validation" });
+  for (
+    const scalar of [
+      z.string().min(2, "Authored minimum"),
+      z.string().refine(() => false, "Authored refinement"),
+    ]
+  ) {
+    const result = parse(scalar);
+    assert(!result.success);
+    assert(result.error.issues[0]!.message.startsWith("Authored"));
+  }
+  const result = parse(z.string().min(2));
+  assert(!result.success);
+  assertEquals(result.error.issues[0]!.message, "Localized validation");
+});

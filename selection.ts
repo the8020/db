@@ -1,3 +1,4 @@
+import { msg } from "./i18n/messages.ts";
 import { fieldMetadata, fieldSchemas, z } from "./fields.ts";
 import { decimalToScaled } from "./src/values.ts";
 
@@ -17,6 +18,25 @@ export interface Selection<Value = unknown> {
   option: SelectionOption;
   low: Value;
   high?: Value;
+}
+
+export const selectionTexts = [
+  msg("selection.enter_a_value"),
+  msg("selection.only_a_range_accepts_an_upper_endpoint"),
+  msg("selection.patterns_require_a_text_field"),
+  msg("selection.this_operator_requires_an_ordered_non_null_value"),
+  msg("selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint"),
+  msg("selection.enter_a_text_pattern"),
+  msg("selection.a_pattern_cannot_end_with_an_escape"),
+];
+
+class SelectionError extends TypeError {
+  readonly text;
+  constructor(key: string) {
+    const text = msg(key);
+    super(text.fallback);
+    this.text = text;
+  }
 }
 
 const elementSymbol = Symbol.for("the8020.db.selection-element");
@@ -44,6 +64,8 @@ export function selectionSchema<T extends z.ZodType>(
       inner.type === "date" && typeof input === "string"
         ? new Date(input)
         : input,
+      // Let the outer parse localize defaults while preserving authored errors.
+      { error: () => "" },
     );
   const compare = (input: unknown): string | number | bigint => {
     if (storage?.type === "decimal") {
@@ -59,36 +81,40 @@ export function selectionSchema<T extends z.ZodType>(
   }).transform((item, context): Selection<z.output<T>> => {
     try {
       if (!Object.hasOwn(item, "low") || item.low === undefined) {
-        throw new TypeError("Enter a value.");
+        throw new SelectionError("selection.enter_a_value");
       }
       if (item.option !== "BT" && item.high !== undefined) {
-        throw new TypeError("Only a range accepts an upper endpoint.");
+        throw new SelectionError(
+          "selection.only_a_range_accepts_an_upper_endpoint",
+        );
       }
       if (item.option === "CP") {
         if (
           inner.type !== "string" || storage?.type === "decimal" ||
           storage?.type === "datetime"
         ) {
-          throw new TypeError("Patterns require a text field.");
+          throw new SelectionError("selection.patterns_require_a_text_field");
         }
         selectionPattern(item.low);
         return item as Selection<z.output<T>>;
       }
       const low = value(item.low);
-      if (low === undefined) throw new TypeError("Enter a value.");
+      if (low === undefined) {
+        throw new SelectionError("selection.enter_a_value");
+      }
       if (
         !["EQ", "NE"].includes(item.option) &&
         (low === null || inner.type === "boolean")
       ) {
-        throw new TypeError(
-          "This operator requires an ordered, non-null value.",
+        throw new SelectionError(
+          "selection.this_operator_requires_an_ordered_non_null_value",
         );
       }
       if (item.option === "BT") {
         const high = value(item.high);
         if (high == null || compare(low) > compare(high)) {
-          throw new TypeError(
-            "The upper endpoint must be at or after the lower endpoint.",
+          throw new SelectionError(
+            "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint",
           );
         }
         return { ...item, low, high } as Selection<z.output<T>>;
@@ -97,10 +123,18 @@ export function selectionSchema<T extends z.ZodType>(
         z.output<T>
       >;
     } catch (error) {
-      context.addIssue({
-        code: "custom",
-        message: error instanceof Error ? error.message : "Invalid selection",
-      });
+      if (error instanceof z.ZodError) {
+        for (const issue of error.issues) {
+          context.addIssue({ ...issue, message: issue.message || undefined });
+        }
+      } else {
+        context.addIssue({
+          code: "custom",
+          ...(error instanceof SelectionError
+            ? { params: { text: error.text } }
+            : { message: error instanceof Error ? error.message : undefined }),
+        });
+      }
       return z.NEVER;
     }
   });
@@ -112,14 +146,18 @@ export function selectionSchema<T extends z.ZodType>(
 
 /** * and ? are wildcards; backslash quotes the next character. SQL %/_ are literal. */
 export function selectionPattern(input: unknown): string {
-  if (typeof input !== "string") throw new TypeError("Enter a text pattern.");
+  if (typeof input !== "string") {
+    throw new SelectionError("selection.enter_a_text_pattern");
+  }
   let result = "";
   for (let index = 0; index < input.length; index++) {
     let char = input[index]!;
     if (char === "\\") {
       char = input[++index]!;
       if (char === undefined) {
-        throw new TypeError("A pattern cannot end with an escape.");
+        throw new SelectionError(
+          "selection.a_pattern_cannot_end_with_an_escape",
+        );
       }
     } else if (char === "*" || char === "?") {
       result += char === "*" ? "%" : "_";

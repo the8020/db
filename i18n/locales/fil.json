@@ -19,6 +19,13 @@
     "programs.check.description": "Suriin ang database ng system",
     "programs.tables-inspect.description": "Suriin ang talahanayan ng database",
     "validation.decimal": "Maglagay ng decimal na may eksaktong {scale} decimal place at hanggang {precision} kabuuang digit.",
-    "fields.value": "Halaga"
+    "fields.value": "Halaga",
+    "selection.enter_a_value": "Maglagay ng halaga.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Ang isang range lamang ang tumatanggap ng isang tuktok ng itaas.",
+    "selection.patterns_require_a_text_field": "Ang mga pattern ay nangangailangan ng isang text field.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Ang operator na ito ay nangangailangan ng isang ordered, hindi null halaga.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Ang itaas na dulo ay dapat na nasa o pagkatapos ng mas mababang dulo.",
+    "selection.enter_a_text_pattern": "Ilagay ang pattern ng teksto.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Ang isang pattern ay hindi matatapos sa isang pagtatakas."
   }
 }

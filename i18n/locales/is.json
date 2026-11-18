@@ -19,6 +19,13 @@
     "programs.check.description": "Athuga kerfisgagnagrunninn",
     "programs.tables-inspect.description": "Skoða gagnagrunnstöflu",
     "validation.decimal": "Sláðu inn tugabrot með nákvæmlega {scale} aukastöfum og að hámarki {precision} tölustöfum alls.",
-    "fields.value": "Gildi"
+    "fields.value": "Gildi",
+    "selection.enter_a_value": "Sláðu inn gildi.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Aðeins úrval tekur við efri endapunkti.",
+    "selection.patterns_require_a_text_field": "Mönnurnar krefjast textafelds.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Þessi virkjan krefst raðfests, ekki nulli gildi.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Efri endpunkturinn skal vera á eða eftir neðri endpunkturinn.",
+    "selection.enter_a_text_pattern": "Settu inn textamynd.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Mönn getur ekki endađ með flótta."
   }
 }

@@ -19,6 +19,13 @@
     "programs.check.description": "Sprawdza bazę danych systemu",
     "programs.tables-inspect.description": "Sprawdza tabelę bazy danych",
     "validation.decimal": "Wprowadź liczbę dziesiętną. Wymagana liczba miejsc po przecinku: {scale}; maksymalna liczba cyfr łącznie: {precision}.",
-    "fields.value": "Wartość"
+    "fields.value": "Wartość",
+    "selection.enter_a_value": "Wprowadź wartość.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Tylko zakres przyjmuje górny punkt końcowy.",
+    "selection.patterns_require_a_text_field": "Wzorce wymagają pola tekstu.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Ten operator wymaga wartości uporządkowanej, nie null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Górny punkt końcowy musi znajdować się przy lub po dolnym.",
+    "selection.enter_a_text_pattern": "Wprowadź wzór tekstu.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Wzorzec nie kończy się ucieczką."
   }
 }

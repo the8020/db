@@ -19,6 +19,13 @@
     "programs.check.description": "Έλεγχος της βάσης δεδομένων του συστήματος",
     "programs.tables-inspect.description": "Επιθεώρηση πίνακα βάσης δεδομένων",
     "validation.decimal": "Εισαγάγετε δεκαδικό αριθμό με ακριβώς {scale} δεκαδικά ψηφία και έως {precision} ψηφία συνολικά.",
-    "fields.value": "Τιμή"
+    "fields.value": "Τιμή",
+    "selection.enter_a_value": "Εισαγάγετε μια τιμή.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Μόνο μια περιοχή δέχεται ένα ανώτερο τερματικό σημείο.",
+    "selection.patterns_require_a_text_field": "Τα πρότυπα απαιτούν ένα πεδίο κειμένου.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Ο χειριστής αυτός απαιτεί μια διαταγμένη τιμή που δεν είναι null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Το ανώτερο τερματικό σημείο πρέπει να βρίσκεται στο κάτω τερματικό σημείο ή μετά από αυτό.",
+    "selection.enter_a_text_pattern": "Εισάγετε ένα πρότυπο κειμένου.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Ένα σχέδιο δεν μπορεί να τελειώσει με μια απόδραση."
   }
 }

@@ -19,6 +19,13 @@
     "programs.check.description": "Semak pangkalan data sistem",
     "programs.tables-inspect.description": "Periksa jadual pangkalan data",
     "validation.decimal": "Masukkan perpuluhan dengan tepat {scale} tempat perpuluhan dan jumlah maksimum {precision} digit.",
-    "fields.value": "Nilai"
+    "fields.value": "Nilai",
+    "selection.enter_a_value": "Masukkan nilai.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Hanya satu julat yang menerima titik akhir atas.",
+    "selection.patterns_require_a_text_field": "Pola memerlukan medan teks.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Operator ini memerlukan nilai yang diperintahkan, bukan null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Titik hujung atas mesti berada pada atau selepas titik hujung bawah.",
+    "selection.enter_a_text_pattern": "Masukkan corak teks.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Satu corak tidak boleh berakhir dengan melarikan diri."
   }
 }

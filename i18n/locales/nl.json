@@ -19,6 +19,13 @@
     "programs.check.description": "De systeemdatabase controleren",
     "programs.tables-inspect.description": "Een databasetabel bekijken",
     "validation.decimal": "Voer een decimaal in met precies {scale} decimalen en maximaal {precision} cijfers in totaal.",
-    "fields.value": "Waarde"
+    "fields.value": "Waarde",
+    "selection.enter_a_value": "Voer een waarde in.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Alleen een bereik accepteert een bovenste eindpunt.",
+    "selection.patterns_require_a_text_field": "Voor patronen is een tekstveld nodig.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Deze operator vereist een geordende, niet-null-waarde.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Het bovenste eindpunt moet op of na het onderste eindpunt liggen.",
+    "selection.enter_a_text_pattern": "Voer een tekstpatroon in.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Een patroon kan niet eindigen met een ontsnapping."
   }
 }

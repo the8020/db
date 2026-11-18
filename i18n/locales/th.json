@@ -19,6 +19,13 @@
     "programs.check.description": "ตรวจสอบฐานข้อมูลระบบ",
     "programs.tables-inspect.description": "ตรวจสอบตารางฐานข้อมูล",
     "validation.decimal": "ป้อนทศนิยม {scale} ตำแหน่งพอดี และรวมไม่เกิน {precision} หลัก",
-    "fields.value": "ค่า"
+    "fields.value": "ค่า",
+    "selection.enter_a_value": "ป้อนค่า",
+    "selection.only_a_range_accepts_an_upper_endpoint": "เพียงระยะที่ยอมรับจุดปลายด้านบน",
+    "selection.patterns_require_a_text_field": "รูปแบบต้องมีกรอบข้อความ",
+    "selection.this_operator_requires_an_ordered_non_null_value": "ตัวประกอบนี้ต้องมีค่าที่สั่งซื้อ ไม่ใช่อา",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "จุดปลายด้านบนต้องอยู่ที่ จุดปลายด้านล่าง หรือหลังจากนั้น",
+    "selection.enter_a_text_pattern": "กรอกรูปข้อความ",
+    "selection.a_pattern_cannot_end_with_an_escape": "รูปแบบไม่ได้จบลงด้วยการหนี"
   }
 }

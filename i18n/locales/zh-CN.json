@@ -19,6 +19,13 @@
     "programs.check.description": "检查系统数据库",
     "programs.tables-inspect.description": "检查数据库表",
     "validation.decimal": "输入小数，必须恰有 {scale} 位小数，总位数最多为 {precision} 位。",
-    "fields.value": "值"
+    "fields.value": "值",
+    "selection.enter_a_value": "请输入值。",
+    "selection.only_a_range_accepts_an_upper_endpoint": "只有一个范围可以接受上端点.",
+    "selection.patterns_require_a_text_field": "图案需要一个文本字段.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "这个操作符需要一个有序的,非null值.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "顶端点必须在或在下端点之后.",
+    "selection.enter_a_text_pattern": "输入一个文本模式.",
+    "selection.a_pattern_cannot_end_with_an_escape": "一个模式不能以逃跑结束."
   }
 }

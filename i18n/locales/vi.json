@@ -19,6 +19,13 @@
     "programs.check.description": "Kiểm tra cơ sở dữ liệu hệ thống",
     "programs.tables-inspect.description": "Kiểm tra bảng cơ sở dữ liệu",
     "validation.decimal": "Nhập số thập phân có đúng {scale} chữ số sau dấu thập phân và tổng tối đa {precision} chữ số.",
-    "fields.value": "Giá trị"
+    "fields.value": "Giá trị",
+    "selection.enter_a_value": "Nhập giá trị.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Chỉ có một phạm vi chấp nhận một điểm cuối trên.",
+    "selection.patterns_require_a_text_field": "Các mẫu yêu cầu một trường văn bản.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Điều này yêu cầu một giá trị được sắp xếp, không phải là null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Điểm cuối trên phải ở hoặc sau điểm cuối dưới.",
+    "selection.enter_a_text_pattern": "Nhập một mẫu văn bản.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Một mô hình không thể kết thúc bằng một cuộc trốn thoát."
   }
 }

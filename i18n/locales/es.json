@@ -19,6 +19,13 @@
     "programs.check.description": "Comprobar la base de datos del sistema",
     "programs.tables-inspect.description": "Inspeccionar una tabla de la base de datos",
     "validation.decimal": "Introduzca un decimal con exactamente {scale} decimales y un máximo de {precision} dígitos en total.",
-    "fields.value": "Valor"
+    "fields.value": "Valor",
+    "selection.enter_a_value": "Introduzca un valor.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Sólo un rango acepta un extremo superior.",
+    "selection.patterns_require_a_text_field": "Los patrones necesitan un campo de texto.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Este operador requiere un valor ordenado no null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "El extremo superior deberá estar en o después del extremo inferior.",
+    "selection.enter_a_text_pattern": "Ingrese un patrón de texto.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Un patrón no puede terminar con una fuga."
   }
 }

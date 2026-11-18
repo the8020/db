@@ -19,6 +19,13 @@
     "programs.check.description": "Periksa basis data sistem",
     "programs.tables-inspect.description": "Periksa tabel basis data",
     "validation.decimal": "Masukkan desimal dengan tepat {scale} angka desimal dan maksimal {precision} digit total.",
-    "fields.value": "Nilai"
+    "fields.value": "Nilai",
+    "selection.enter_a_value": "Masukkan nilai.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Hanya kisaran yang menerima titik akhir atas.",
+    "selection.patterns_require_a_text_field": "Pola membutuhkan bidang teks.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Operator ini membutuhkan nilai yang tertib, bukan null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Titik akhir atas harus berada di atau setelah titik akhir bawah.",
+    "selection.enter_a_text_pattern": "Masukkan pola teks.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Sebuah pola tidak bisa berakhir dengan melarikan diri."
   }
 }

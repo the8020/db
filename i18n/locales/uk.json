@@ -19,6 +19,13 @@
     "programs.check.description": "Перевіряє системну базу даних",
     "programs.tables-inspect.description": "Показує відомості про таблицю бази даних",
     "validation.decimal": "Введіть десяткове число. Кількість знаків після коми: {scale}; максимальна кількість цифр: {precision}.",
-    "fields.value": "Значення"
+    "fields.value": "Значення",
+    "selection.enter_a_value": "Введіть значення.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Тільки діапазон приймає верхню кінцеву точку.",
+    "selection.patterns_require_a_text_field": "Для шаблонів потрібне поле тексту.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Цей оператор вимагає замовленої, не null-значення.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Верхня кінцева точка повинна бути на нижній кінцевій точці або після неї.",
+    "selection.enter_a_text_pattern": "Введіть текст.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Модель не закінчується втечкою."
   }
 }
