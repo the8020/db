@@ -8,7 +8,7 @@
     "table.choose_a_table_by_its_name_or": "בחרו טבלה לפי שמה או החבילה שבבעלותה. פתחו אותה כדי לעיין בשורות ולבדוק את השדות.",
     "table.status": "מצב",
     "table.the_table_s_current_catalog_state": "המצב הנוכחי של הטבלה בקטלוג.",
-    "package.description": "שפת הגדרת טבלאות, סביבת הריצה של Kysely ומעריך מסד הנתונים של \u206680|20\u2069",
+    "package.description": "שפת הגדרת טבלאות, סביבת הריצה של Kysely ומעריך מסד הנתונים של ⁦80|20⁩",
     "programs.sql.description": "הרצת SQL על מסד הנתונים של המערכת",
     "programs.tables-list.description": "רשימת טבלאות מסד הנתונים",
     "programs.tables-sync.description": "סנכרון טבלת מסד נתונים",
@@ -19,6 +19,13 @@
     "programs.check.description": "בדיקת מסד הנתונים של המערכת",
     "programs.tables-inspect.description": "בדיקת טבלת מסד נתונים",
     "validation.decimal": "יש להזין מספר עשרוני עם בדיוק {scale} ספרות אחרי הנקודה ולכל היותר {precision} ספרות בסך הכול.",
-    "fields.value": "ערך"
+    "fields.value": "ערך",
+    "selection.enter_a_value": "יש להזין ערך.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "רק טווח מקבל נקודת קצה עליונה.",
+    "selection.patterns_require_a_text_field": "דפוסים דורשים שדה טקסט.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "המפעיל הזה דורש ערך מסודר שאינו null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "נקודת הסיום העליונה חייבת להיות בנקודת הסיום התחתונה או אחריה.",
+    "selection.enter_a_text_pattern": "הכנס דפוס טקסט.",
+    "selection.a_pattern_cannot_end_with_an_escape": "דפוס לא יכול להסתיים עם בריחה."
   }
 }

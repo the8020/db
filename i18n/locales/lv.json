@@ -19,6 +19,13 @@
     "programs.check.description": "Pārbaudīt sistēmas datubāzi",
     "programs.tables-inspect.description": "Pārskatīt datubāzes tabulu",
     "validation.decimal": "Ievadiet decimālskaitli ar precīzi {scale} zīmēm aiz komata un ne vairāk kā {precision} cipariem kopā.",
-    "fields.value": "Vērtība"
+    "fields.value": "Vērtība",
+    "selection.enter_a_value": "Ievadiet vērtību.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Tikai diapazonā pieņem augšējo robežpunktu.",
+    "selection.patterns_require_a_text_field": "Pamatam ir jābūt teksta laukam.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Šis operators pieprasa noregulētu, nenull vērtību.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Augstākā galda ir jābūt zemākajai galdei vai pēc tam.",
+    "selection.enter_a_text_pattern": "Iekļaut tekstu modeļu.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Pētījums nevar beidzot ar bēgšanu."
   }
 }

@@ -19,6 +19,13 @@
     "programs.check.description": "Verifica il database di sistema",
     "programs.tables-inspect.description": "Esamina una tabella del database",
     "validation.decimal": "Inserisci un decimale con esattamente {scale} cifre decimali e al massimo {precision} cifre totali.",
-    "fields.value": "Valore"
+    "fields.value": "Valore",
+    "selection.enter_a_value": "Inserisci un valore.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Solo un intervallo accetta un endpoint superiore.",
+    "selection.patterns_require_a_text_field": "I modelli richiedono un campo di testo.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Questo operatore richiede un valore ordinato non null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Il punto di fine superiore deve essere situato al punto di fine inferiore o dopo di esso.",
+    "selection.enter_a_text_pattern": "Inserire un modello di testo.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Un modello non può finire con una fuga."
   }
 }

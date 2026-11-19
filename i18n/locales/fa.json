@@ -8,7 +8,7 @@
     "table.choose_a_table_by_its_name_or": "جدول را با نام یا بستهٔ مالک آن انتخاب کنید. برای مرور سطرها و بررسی فیلدها آن را باز کنید.",
     "table.status": "وضعیت",
     "table.the_table_s_current_catalog_state": "وضعیت فعلی جدول در فهرست.",
-    "package.description": "زبان تعریف جدول، محیط اجرای Kysely و ارزیاب پایگاه دادهٔ \u206680|20\u2069",
+    "package.description": "زبان تعریف جدول، محیط اجرای Kysely و ارزیاب پایگاه دادهٔ ⁦80|20⁩",
     "programs.sql.description": "اجرای SQL روی پایگاه دادهٔ سیستم",
     "programs.tables-list.description": "فهرست جدول‌های پایگاه داده",
     "programs.tables-sync.description": "همگام‌سازی یک جدول پایگاه داده",
@@ -19,6 +19,13 @@
     "programs.check.description": "بررسی پایگاه دادهٔ سیستم",
     "programs.tables-inspect.description": "بررسی یک جدول پایگاه داده",
     "validation.decimal": "عددی اعشاری با دقیقاً {scale} رقم اعشار و حداکثر {precision} رقم در مجموع وارد کنید.",
-    "fields.value": "مقدار"
+    "fields.value": "مقدار",
+    "selection.enter_a_value": "مقداری وارد کنید.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "فقط محدوده ای یک نقطه آخر بالا را قبول می کند.",
+    "selection.patterns_require_a_text_field": "الگوها نیاز به یک زمینه متن دارند.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "این عامل نیاز به یک مقدار سفارش شده غیر null دارد.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "نقطه انتهای بالای آن باید در نقطه انتهای پایین تر یا بعد از آن باشد.",
+    "selection.enter_a_text_pattern": "یک الگوی متن وارد کنید.",
+    "selection.a_pattern_cannot_end_with_an_escape": "یک الگوی نمیتونه با فرار تموم بشه"
   }
 }

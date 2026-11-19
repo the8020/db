@@ -64,6 +64,8 @@ export function selectionSchema<T extends z.ZodType>(
       inner.type === "date" && typeof input === "string"
         ? new Date(input)
         : input,
+      // Let the outer parse localize defaults while preserving authored errors.
+      { error: () => "" },
     );
   const compare = (input: unknown): string | number | bigint => {
     if (storage?.type === "decimal") {
@@ -122,7 +124,9 @@ export function selectionSchema<T extends z.ZodType>(
       >;
     } catch (error) {
       if (error instanceof z.ZodError) {
-        for (const issue of error.issues) context.addIssue({ ...issue, message: undefined });
+        for (const issue of error.issues) {
+          context.addIssue({ ...issue, message: issue.message || undefined });
+        }
       } else {
         context.addIssue({
           code: "custom",

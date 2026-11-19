@@ -19,6 +19,13 @@
     "programs.check.description": "시스템 데이터베이스 검사",
     "programs.tables-inspect.description": "데이터베이스 테이블 확인",
     "validation.decimal": "소수점 이하 정확히 {scale}자리이며 전체 자릿수는 최대 {precision}자리인 소수를 입력하세요.",
-    "fields.value": "값"
+    "fields.value": "값",
+    "selection.enter_a_value": "값을 입력하세요.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "한 범위만 상위 끝점을 받아들일 수 있습니다.",
+    "selection.patterns_require_a_text_field": "패턴은 텍스트 필드를 필요로 합니다.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "이 사업자는 정해진, null가 아닌 값을 요구한다.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "위쪽 끝점은 아래쪽 끝점 또는 그 이후에 있어야 합니다.",
+    "selection.enter_a_text_pattern": "텍스트 패턴을 입력하세요.",
+    "selection.a_pattern_cannot_end_with_an_escape": "패턴은 탈출으로 끝나지 않습니다."
   }
 }

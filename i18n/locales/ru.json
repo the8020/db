@@ -19,6 +19,13 @@
     "programs.check.description": "Проверяет системную базу данных",
     "programs.tables-inspect.description": "Показывает сведения о таблице базы данных",
     "validation.decimal": "Введите десятичное число. Число знаков после запятой: {scale}; максимальное число цифр: {precision}.",
-    "fields.value": "Значение"
+    "fields.value": "Значение",
+    "selection.enter_a_value": "Введите значение.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Только диапазон принимает верхнюю конец.",
+    "selection.patterns_require_a_text_field": "Узоры требуют текстового поля.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Этот оператор требует порядкового значения, не связанного с null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Верхняя конечная точка должна быть на нижней конечной точке или после нее.",
+    "selection.enter_a_text_pattern": "Введите текст.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Нельзя закончить с бегством."
   }
 }

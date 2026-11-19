@@ -19,6 +19,13 @@
     "programs.check.description": "Die Systemdatenbank prüfen",
     "programs.tables-inspect.description": "Eine Datenbanktabelle prüfen",
     "validation.decimal": "Geben Sie eine Dezimalzahl mit genau {scale} Nachkommastellen und insgesamt höchstens {precision} Ziffern ein.",
-    "fields.value": "Wert"
+    "fields.value": "Wert",
+    "selection.enter_a_value": "Geben Sie einen Wert ein.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Nur ein Bereich akzeptiert einen oberen Endpunkt.",
+    "selection.patterns_require_a_text_field": "Muster benötigen ein Textfeld.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Dieser Betreiber benötigt einen ordneten, nicht-null-Wert.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Der obere Endpunkt muss an oder nach dem unteren Endpunkt liegen.",
+    "selection.enter_a_text_pattern": "Ein Textmuster eingeben.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Ein Muster kann nicht mit einer Flucht enden."
   }
 }

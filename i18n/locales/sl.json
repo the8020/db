@@ -19,6 +19,13 @@
     "programs.check.description": "Preveri sistemsko zbirko podatkov",
     "programs.tables-inspect.description": "Pregleda tabelo zbirke podatkov",
     "validation.decimal": "Vnesite decimalno število z natanko {scale} decimalnimi mesti in največ {precision} števkami skupaj.",
-    "fields.value": "Vrednost"
+    "fields.value": "Vrednost",
+    "selection.enter_a_value": "Vnesite vrednost.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Samo območje sprejme zgornjo končno točko.",
+    "selection.patterns_require_a_text_field": "Vzorci zahtevajo polje besedila.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Ta operater zahteva zaporedno vrednost, ki ni null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Zgornja končna točka mora biti na nižji končni točki ali po njej.",
+    "selection.enter_a_text_pattern": "Vnesite vzorec besedila.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Vzorec se ne more končati z pobegom."
   }
 }

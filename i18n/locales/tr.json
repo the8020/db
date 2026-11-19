@@ -19,6 +19,13 @@
     "programs.check.description": "Sistem veritabanını denetle",
     "programs.tables-inspect.description": "Veritabanı tablosunu incele",
     "validation.decimal": "Tam olarak {scale} ondalık basamak ve en fazla {precision} toplam rakam içeren bir sayı girin.",
-    "fields.value": "Değer"
+    "fields.value": "Değer",
+    "selection.enter_a_value": "Bir değer girin.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Sadece bir aralık üst bir uç noktasını kabul eder.",
+    "selection.patterns_require_a_text_field": "Şablonlar bir metin alanına ihtiyaç duyar.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Bu işletimci, düzenlenmiş, null olmayan bir değer gerektirir.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Yukarı uç noktası alt uç noktasında veya sonrasında olmalıdır.",
+    "selection.enter_a_text_pattern": "Bir metin örneğini girin.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Bir patern kaçışla bitemez."
   }
 }

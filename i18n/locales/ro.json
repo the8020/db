@@ -19,6 +19,13 @@
     "programs.check.description": "Verifică baza de date a sistemului",
     "programs.tables-inspect.description": "Inspectează un tabel din baza de date",
     "validation.decimal": "Introduceți un număr zecimal cu exact {scale} zecimale și cel mult {precision} cifre în total.",
-    "fields.value": "Valoare"
+    "fields.value": "Valoare",
+    "selection.enter_a_value": "Introduceți o valoare.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Numai o gamă acceptă un punct de extremă superior.",
+    "selection.patterns_require_a_text_field": "Schemele necesită un câmp de text.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Acest operator necesită o valoare ordonată, non-null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Punctul de extremă superior trebuie să fie la punctul de extremă inferior sau după acesta.",
+    "selection.enter_a_text_pattern": "Introduceți un model de text.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Un model nu se poate termina cu o scăpare."
   }
 }

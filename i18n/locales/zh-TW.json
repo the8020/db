@@ -19,6 +19,13 @@
     "programs.check.description": "檢查系統資料庫",
     "programs.tables-inspect.description": "檢查資料庫表",
     "validation.decimal": "輸入小數，必須恰有 {scale} 位小數，總位數最多為 {precision} 位。",
-    "fields.value": "值"
+    "fields.value": "值",
+    "selection.enter_a_value": "請輸入值。",
+    "selection.only_a_range_accepts_an_upper_endpoint": "只有一個範圍可以接受上端點.",
+    "selection.patterns_require_a_text_field": "圖案需要一個文本欄位.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "這個運算符需要有序的非null值.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "上端點必須在下端點或後端點.",
+    "selection.enter_a_text_pattern": "輸入一個文字模式.",
+    "selection.a_pattern_cannot_end_with_an_escape": "這樣的模式不能以逃跑結束."
   }
 }

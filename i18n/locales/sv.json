@@ -19,6 +19,13 @@
     "programs.check.description": "Kontrollera systemdatabasen",
     "programs.tables-inspect.description": "Granska en databastabell",
     "validation.decimal": "Ange ett decimaltal med exakt {scale} decimaler och högst {precision} siffror totalt.",
-    "fields.value": "Värde"
+    "fields.value": "Värde",
+    "selection.enter_a_value": "Ange ett värde.",
+    "selection.only_a_range_accepts_an_upper_endpoint": "Endpunkten accepteras endast i ett område.",
+    "selection.patterns_require_a_text_field": "Mönster kräver ett textfält.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "Denna operatör kräver ett ordinerat värde som inte är null.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "Den övre ändpunkten ska vara vid eller efter den nedre ändpunkten.",
+    "selection.enter_a_text_pattern": "Ange ett textmönster.",
+    "selection.a_pattern_cannot_end_with_an_escape": "Ett mönster kan inte sluta med en flykt."
   }
 }

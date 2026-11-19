@@ -19,6 +19,13 @@
     "programs.check.description": "システムデータベースの確認",
     "programs.tables-inspect.description": "データベーステーブルの確認",
     "validation.decimal": "小数点以下をちょうど {scale} 桁、総桁数を最大 {precision} 桁にしてください。",
-    "fields.value": "値"
+    "fields.value": "値",
+    "selection.enter_a_value": "値を入力してください。",
+    "selection.only_a_range_accepts_an_upper_endpoint": "範囲だけが上端点を受け入れます.",
+    "selection.patterns_require_a_text_field": "パターンにはテキストフィールドが必要です.",
+    "selection.this_operator_requires_an_ordered_non_null_value": "このオペレーターは,順序式,非null値を必要とします.",
+    "selection.the_upper_endpoint_must_be_at_or_after_the_lower_endpoint": "上端点は,下端点またはそれ以降にある必要があります.",
+    "selection.enter_a_text_pattern": "テキストパターンを入力します.",
+    "selection.a_pattern_cannot_end_with_an_escape": "パターンは逃走で終わらない"
   }
 }
