@@ -811,7 +811,10 @@ export class Schema {
     if (route === "cleanup") {
       const migrate = this.migrations.get(id);
       if (migrate) {
-        const { schemaTransaction } = await import("../src/runtime.ts");
+        // A literal import pulls the query runtime into Deno's cold schema graph
+        // even for catalog operations that never run a migration.
+        const { schemaTransaction }: typeof import("../src/runtime.ts") =
+          await import(new URL("../src/runtime.ts", import.meta.url).href);
         const tx = schemaTransaction(
           this.backend,
           this.transaction!,
